@@ -2,12 +2,12 @@
 
 ## Problem statement
 
-EPUB Publications are traditionally based on text. With Media Overlays, EPUB 3 enables the synchronization of alternative media tracks with text-based content. This allows various kind of Publications, for instance where the entire content is available both as text and audio ("full text / full audio"), or where a fraction of the text is also available as audio ("full text / partial audio"), or even where the primary content is only available as audio while text is only used for the table of content ("audio-only"). Other accessible tracks could be used too, such as sign-language video or braille text.
+[EPUB Publications](http://www.idpf.org/epub/301/spec/epub-publications.html) are traditionally based on text. With [Media Overlays](http://www.idpf.org/epub/301/spec/epub-mediaoverlays.html), EPUB 3 enables the synchronization of alternative media tracks with text-based content. This allows various kind of publications, for instance where the entire content is available both as text and audio ("full text / full audio"), or where a fraction of the text is also available as audio ("full text / partial audio"), or even where the primary content is only available as audio while text is only used for the table of content ("audio-only"). Other accessible tracks could be used too, such as sign-language video or braille text.
 
 The print-disabled community would like that the various modes in which a user can access the **primary content** of a publication are exposed through metadata. Knowing this information upfront is essential to discover if a publication will be accessible before acquiring it.
 
 Initial work will focus on coming up with metadata to describe the following types of publication:
-  * full text
+  * text-only
   * full text / full audio
   * full text / partial audio
   * audio-only
@@ -43,9 +43,9 @@ In addition, the `rendition:accessMode` is an attribute on `rootfile` elements i
 
 Our basic requirements is to come up with a (set of) metadata property(ies) that:
 
-- describe the various modes (visual, auditory, etc) in which the primary content is communicated
-- describe whether the entire content is available in a given mode, or if only a (significant) fraction of it is available.
-- allow modes to be combined, in order to reduce the risk of having a list growing exponentially with the number of possible combinations (given two modes 'text' and 'audio', there are already five combinations: 'text-only', 'audio-only', 'full-text/full-audio', 'full-text/partial-audio', 'partial-text/full-audio').
+- describe the various **modes of access** (visual, auditory, etc) in which the primary content is communicated
+- describe whether the **entire content** is available in a given mode, or if only a (significant) **fraction** of it is available.
+- allow modes to be **combined**, in order to reduce the risk of having a list growing exponentially with the number of possible combinations (given two modes 'text' and 'audio', there are already five combinations: 'text-only', 'audio-only', 'full-text/full-audio', 'full-text/partial-audio', 'partial-text/full-audio').
 
 ### Metadata location
 
