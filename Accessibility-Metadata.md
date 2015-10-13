@@ -42,10 +42,10 @@ In addition, the `rendition:accessMode` is an attribute on `rootfile` elements i
 ### Metadata property
 
 Our basic requirements is to come up with a (set of) metadata property(ies) that:
-
+- Differentiate the multimedia controlled by Media Overlays from the multimedia clips in general 
 - describe the various **modes of access** (visual, auditory, etc) in which the primary content is communicated
 - describe whether the **entire content** is available in a given mode, or if only a (significant) **fraction** of it is available.
-- allow modes to be **combined**, in order to reduce the risk of having a list growing exponentially with the number of possible combinations (given two modes 'text' and 'audio', there are already five combinations: 'text-only', 'audio-only', 'full-text/full-audio', 'full-text/partial-audio', 'partial-text/full-audio').
+- allow modes to be **combined**, in order to reduce the risk of having a list growing exponentially with the number of possible combinations (given two modes 'text' and 'audio', there are already five combinations to start with: 'text-only', 'audio-only', 'full-text/full-audio', 'full-text/partial-audio', 'partial-text/full-audio'). The combinations would also include videos in the future.
 
 ### Metadata location
 
