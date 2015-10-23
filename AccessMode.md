@@ -1,1 +1,0 @@
-Create a Table below of primary / secondary schema.org potential accessMode matrix of options
