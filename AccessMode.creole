@@ -13,7 +13,7 @@ A list of single or combined accessModes that are sufficient to understand all t
 |full text / partial audio ebook|(auditory, textual)|as appropriate i.e. (tableOfContents)|(textual), (auditory, textual)|
 |audio-only ebook|(auditory)|as appropriate i.e. (tableOfContents)|(auditory)|
 
-Gerardo's notes    
+Charles' notes    
 
 Create a Table below of primary / secondary schema.org potential accessMode matrix of options, this is an initial placeholder, the EditMode needs to be either (Creole, Org-mode, or Textile to see the table correctly)
 
