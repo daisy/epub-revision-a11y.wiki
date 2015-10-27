@@ -4,7 +4,7 @@ Proposal:
 Create a new property called accessModeSufficient (in schema.org and IMS Global Access for All, harmonized elsewhere are appropriate). A better name is welcome! The concept is:   
 A list of single or combined accessModes that are sufficient to understand all the intellectual content of a resource.
 
-|Example|accessMode|accessFeature|*new* accessModeSufficient|
+|**Example**|**accessMode**|**accessFeature**|** *proposed* accessModeSufficient**|
 |Video with captions|(visual, auditory)|(captions)|(visual), (visual, auditory)|
 |Video with audio description|(visual, auditory)|(audioDescription)|(auditory), (visual, auditory)|
 |Video with captions and audio description|(visual, auditory)|(audioDescription, captions)|(auditory), (visual), (visual, auditory)|
