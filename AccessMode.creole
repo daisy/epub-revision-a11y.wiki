@@ -1,6 +1,7 @@
 Note: EditMode needs to be either Creole, Org-mode, or Textile to see the table correctly.
 
-Proposal: create a new property called accessModeSufficient (in schema.org and IMS Global Access for All, harmonized elsewhere are appropriate). A better name is welcome! The concept is:   
+Proposal:    
+Create a new property called accessModeSufficient (in schema.org and IMS Global Access for All, harmonized elsewhere are appropriate). A better name is welcome! The concept is:   
 A list of single or combined accessModes that are sufficient to understand all the intellectual content of a resource.
 
 |Example|accessMode|accessFeature|*new* accessModeSufficient|
@@ -9,12 +10,10 @@ A list of single or combined accessModes that are sufficient to understand all t
 |Video with captions and audio description|(visual, auditory)|(audioDescription, captions)|(auditory), (visual), (visual, auditory)|
 |text-only ebook|(textual)|as appropriate i.e. (tableOfContents)|(textual)|
 |full text / full audio ebook|(auditory, textual)|as appropriate i.e. (tableOfContents)|(auditory), (textual)|
+|full text / partial audio ebook|(auditory, textual)|as appropriate i.e. (tableOfContents)|(textual), (auditory, textual)|
+|audio-only ebook|(auditory)|as appropriate i.e. (tableOfContents)|(auditory)|
 
-text-only
-full text / full audio
-full text / partial audio
-audio-only
-
+Gerardo's notes    
 
 Create a Table below of primary / secondary schema.org potential accessMode matrix of options, this is an initial placeholder, the EditMode needs to be either (Creole, Org-mode, or Textile to see the table correctly)
 
