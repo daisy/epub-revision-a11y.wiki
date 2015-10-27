@@ -14,14 +14,3 @@ A list of single or combined accessModes that are sufficient to understand all t
 |audio-only ebook|(auditory)|as appropriate i.e. (tableOfContents)|(auditory)|
 |mainly text ebook with image description|(textual, visual)|(alternativeText)|(textual), (textual, visual)|
 |mainly text ebook lacking image description|(textual, visual)| |(textual, visual)|
-    
-
-
-Charles' notes    
-
-Create a Table below of primary / secondary schema.org potential accessMode matrix of options, this is an initial placeholder, the EditMode needs to be either (Creole, Org-mode, or Textile to see the table correctly)
-
-|Example|AccessMode Tag|Link To eBook|
-|Simple Text Only Book|TextOnly|Find Link to a text only book|
-|Text with Fully Described Images|TextWithDescribedImages|Find Link|
-
