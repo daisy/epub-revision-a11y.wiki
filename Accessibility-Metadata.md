@@ -51,8 +51,20 @@ Our basic requirements is to come up with a (set of) metadata property(ies) that
 
 In EPUB, metadata can stand in several places: in the `metadata` element in the Package Document (OPF), in a separates `metadata.xml` file, directly in the XHTML Content Documents as RDFa, linked as an external record.
 
-Simplifying the general metadata approach recommended in EPUB is one of the objective of the general metadata working group. We should make sure that the decisision of the general WG satisfies our requirements for the accessibility metadata.
+Simplifying the general metadata approach recommended in EPUB is one of the objective of the general metadata working group. We should make sure that the decision of the general WG satisfies our requirements for the accessibility metadata.
 
 ### Referencing public drafts?
 
 IMS Access for All version 3 is currently a public draft. The EPUB 3.1 roadmap is to publish a final specification in late 2016. Is there an incompatibility in the roadmaps? Can EPUB reference public drafts?
+
+### Possible solutions (Madeleine)
+1. accessMode could be given optional refinements of "primary" and "secondary". The different cases would then be:
+'text-only': accessMode = textual/primary (Note primary seems unnecessary when only one accessMode exists.)
+'audio-only': accessMode = auditory/primary
+'full-text/full-audio': accessMode = textual/primary, auditory/primary (Note need to indicate they are duplicative)
+'full-text/partial-audio': accessMode = textual/primary, auditory/secondary
+'partial-text/full-audio': accessMode = textual/secondary, auditory/primary
+
+2. accessFeature could be given additional vocabulary of 'text-only', 'audio-only', 'full-text/full-audio', 'full-text/partial-audio', and 'partial-text/full-audio'. This is a precise match for the terms in current use in the industry but risks a long list of options as more modes are introduced. If these use cases are by far the majority of uses expected, however, this is a straightforward solution. 
+
+3. Either of these could be combined with a newly suggested property tentatively called "accessModeSufficient". This is explained in the accompanying [accessModes wiki page](https://github.com/daisy/epub-revision-a11y/wiki/AccessMode).
