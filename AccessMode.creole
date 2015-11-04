@@ -5,9 +5,9 @@ Create a new property called accessModeSufficient (in schema.org and IMS Global 
 A list of single or combined accessModes that are sufficient to understand all the intellectual content of a resource.
 
 |**Example**|**accessMode**|**accessFeature**|** *proposed* accessModeSufficient**|
-|Video with captions|(visual, auditory)|(captions)|(visual), (visual, auditory)|
-|Video with audio description|(visual, auditory)|(audioDescription)|(auditory), (visual, auditory)|
-|Video with captions and audio description|(visual, auditory)|(audioDescription, captions)|(auditory), (visual), (visual, auditory)|
+|Video with captions|(auditory, visual)|(captions)|(visual), (auditory, visual)|
+|Video with audio description|(auditory, visual)|(audioDescription)|(auditory), (auditory, visual)|
+|Video with captions and audio description|(visual, auditory)|(audioDescription, captions)|(auditory), (visual), (auditory, visual)|
 |text-only ebook|(textual)|as appropriate i.e. (tableOfContents)|(textual)|
 |audio-only ebook|(auditory)|as appropriate i.e. (tableOfContents)|(auditory)|
 |full text / full audio ebook|(auditory, textual)|as appropriate i.e. (tableOfContents)|(auditory), (textual)|
