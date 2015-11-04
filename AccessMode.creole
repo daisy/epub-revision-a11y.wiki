@@ -12,6 +12,6 @@ A list of single or combined accessModes that are sufficient to understand all t
 |audio-only ebook|(auditory)|as appropriate i.e. (tableOfContents)|(auditory)|
 |full text / full audio ebook|(auditory, textual)|as appropriate i.e. (tableOfContents)|(auditory), (textual)|
 |full text / partial audio ebook|(auditory, textual)|as appropriate i.e. (tableOfContents)|(textual), (auditory, textual)|
-|partial-text/full-audio ebook|(auditory, textual)|as appropriate i.e. (tableOfContents)|(auditory)|
+|partial-text/full-audio ebook|(auditory, textual)|as appropriate i.e. (tableOfContents)|(auditory), (auditory, textual)|
 |mainly text ebook with image description|(textual, visual)|(alternativeText)|(textual), (textual, visual)|
 |mainly text ebook lacking image description|(textual, visual)| |(textual, visual)|
