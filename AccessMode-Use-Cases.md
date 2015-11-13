@@ -1,0 +1,34 @@
+# Use cases for `accessMode` metadata
+
+The following set of publication descriptions intends to cover key uses the `accessMode` and `accessModeSufficent` accessibility metadata properties. 
+
+## 1. "Moby Dick" – Novel 
+
+A publication of prose narrative, with no illustration. After the main content, it contains an informative list of novels from the same author.
+
+* **Case 1.A** - audio media overlays for the main content but not for the back-of-the-book list of novels.
+
+## 2. "Alice in Wonderland" – Children book with illustrations
+
+A short story for children, with complementary illustrations.
+
+* **Case 2.A** - audio media overlays for the text of the story, but no description of illustrations.
+
+## 3. "Physics book" a text-book with many asides and technical drawings
+
+A text-book for high school students. It contains several aside boxes with e.g. tips or summaries. It also contains many technical drawings.
+
+* **Case 3.A** - audio media overlays for the main content, for side boxes, for long descriptions of technical drawings.
+
+## 4. "A history of French cinema" - book/magazine with video content
+
+A book or magazine about famous French movies of the last century. The book features many video excerpts of movies.
+
+* **Case 4.A** - audio media overlays for the textual content, not for the video
+
+## 5. "An interview of John Doe" - a newspaper interview with audio excerpts
+
+An article published in a newspaper about famous writer John Doe, featuring audio excerpts of the recorded interview.
+
+* **Case 5.A** - audio media overlays for the textual content
+
