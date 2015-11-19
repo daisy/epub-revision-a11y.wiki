@@ -8,11 +8,28 @@ A publication of prose narrative, with no illustration. After the main content, 
 
 * **Case 1.A** - audio media overlays for the main content but not for the back-of-the-book list of novels.
 
-## 2. "Alice in Wonderland" – Children book with illustrations
+accessMode = {textual}
+accessModeSufficient = {textual}
+                       {auditory}
+                       {auditory, textual}
+
+Notes: list of other novels not critical to use of the book.
+
+## 2. "Alice in Wonderland" – Children's book with illustrations
 
 A short story for children, with complementary illustrations.
 
 * **Case 2.A** - audio media overlays for the text of the story, but no description of illustrations.
+
+accessMode = {textual/primary, visual/secondary}
+accessModeSufficient = {textual}
+                       {textual, visual}
+                       {auditory}
+                       {auditory, visual}
+                       {auditory, textual, visual}
+                       {auditory, textual}
+
+Notes: Are illustrations critical to using the book? This assumes not.
 
 ## 3. "Physics book" a text-book with many asides and technical drawings
 
