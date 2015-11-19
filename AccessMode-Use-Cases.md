@@ -14,7 +14,7 @@ accessModeSufficient =
 {auditory}  
 {auditory, textual}
 
-Notes: list of other novels not critical to use of the book.
+Notes: List of other novels not critical to use of the book. Should we have an accessFeature for the audio overlays? Or are they main content and belong in accessMode?
 
 ## 2. "Alice in Wonderland" – Children's book with illustrations
 
@@ -46,7 +46,7 @@ accessModeSufficient =
 {auditory, textual}  
 {auditory}  
 
-Notes: If audio of longDescriptions but no text, then not accessible for text-only readers. Don't have a good way to express that. 
+Notes: If audio of longDescriptions but no text for them, then not accessible for text-only readers. Don't have a good way to express that except in accessModeSufficient. 
 
 ## 4. "A history of French cinema" - book/magazine with video content
 
@@ -60,7 +60,7 @@ accessModeSufficient =
 {auditory, visual}
 {auditory}
 
-Notes: Assuming no audio descriptions or captions. But if listening to clips (and text) is sufficient then {auditory} alone is sufficient. There are two kinds of audio here: the media overlay, which is really an access feature, and the audio in the clips, which is primary content. Don't have a good way to express that except in accessModeSufficient.
+Notes: Assuming no audio descriptions or captions. But if listening to clips (and text) is sufficient then {auditory} alone is sufficient. If the clips are not comprehensible without audio description, then {auditory} is not sufficient. There are two kinds of audio here: the media overlay, which may be an access feature that we don't have a name for, and the audio in the clips, which is primary content. Don't have a good way to express that except in accessModeSufficient.
 
 ## 5. "An interview of John Doe" - a newspaper interview with audio excerpts
 
