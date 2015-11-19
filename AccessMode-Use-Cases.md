@@ -8,9 +8,9 @@ A publication of prose narrative, with no illustration. After the main content, 
 
 * **Case 1.A** - audio media overlays for the main content but not for the back-of-the-book list of novels.
 
-accessMode = {textual}
-accessModeSufficient = {textual}
-                       {auditory}
+accessMode = {textual}  
+accessModeSufficient = {textual}  
+                       {auditory}  
                        {auditory, textual}
 
 Notes: list of other novels not critical to use of the book.
@@ -21,12 +21,12 @@ A short story for children, with complementary illustrations.
 
 * **Case 2.A** - audio media overlays for the text of the story, but no description of illustrations.
 
-accessMode = {textual/primary, visual/secondary}
-accessModeSufficient = {textual}
-                       {textual, visual}
-                       {auditory}
-                       {auditory, visual}
-                       {auditory, textual, visual}
+accessMode = {textual/primary, visual/secondary}  
+accessModeSufficient = {textual}  
+                       {textual, visual}  
+                       {auditory}  
+                       {auditory, visual}  
+                       {auditory, textual, visual}  
                        {auditory, textual}
 
 Notes: Are illustrations critical to using the book? This assumes not.
