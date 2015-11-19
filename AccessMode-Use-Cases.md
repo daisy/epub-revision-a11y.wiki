@@ -46,11 +46,19 @@ accessModeSufficient =
 {auditory, textual}  
 {auditory}  
 
+Notes: If audio of longDescriptions but no text, then not accessible for text-only readers. Don't have a good way to express that. 
+
 ## 4. "A history of French cinema" - book/magazine with video content
 
 A book or magazine about famous French movies of the last century. The book features many video excerpts of movies.
 
 * **Case 4.A** - audio media overlays for the textual content, not for the video
+
+accessMode = {auditory/primary, textual/primary, visual/primary}  
+accessModeSufficient =  
+{auditory, textual, visual}  
+
+Notes: Assuming no audio descriptions or captions.
 
 ## 5. "An interview of John Doe" - a newspaper interview with audio excerpts
 
@@ -58,3 +66,10 @@ An article published in a newspaper about famous writer John Doe, featuring audi
 
 * **Case 5.A** - audio media overlays for the textual content
 
+accessMode = {auditory/secondary, textual/primary}  
+accessModeSufficient = 
+{auditory}  
+{auditory, textual}  
+{textual}  
+
+Notes: Assuming the article conveys the information in the recorded excerpts. If the audio excerpts contain significant new material, then {textual} is not sufficient.
