@@ -57,7 +57,7 @@ A book or magazine about famous French movies of the last century. The book feat
 accessMode = {auditory/primary, textual/primary, visual/primary}  
 accessModeSufficient =  
 {auditory, textual, visual}  
-{auditory, visual}
+{auditory, visual}  
 {auditory}
 
 Notes: Assuming no audio descriptions or captions. But if listening to clips (and text) is sufficient then {auditory} alone is sufficient. If the clips are not comprehensible without audio description, then {auditory} is not sufficient. There are two kinds of audio here: the media overlay, which may be an access feature that we don't have a name for, and the audio in the clips, which is primary content. Don't have a good way to express that except in accessModeSufficient.
