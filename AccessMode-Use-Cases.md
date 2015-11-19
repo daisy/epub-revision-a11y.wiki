@@ -39,6 +39,7 @@ A text-book for high school students. It contains several aside boxes with e.g. 
 * **Case 3.A** - audio media overlays for the main content, for side boxes, for long descriptions of technical drawings.
 
 accessMode = {textual/primary, visual/primary}  
+accessFeature = {longDescription}
 accessModeSufficient =  
 {textual, visual}  
 {auditory, visual}  
