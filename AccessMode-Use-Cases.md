@@ -9,9 +9,10 @@ A publication of prose narrative, with no illustration. After the main content, 
 * **Case 1.A** - audio media overlays for the main content but not for the back-of-the-book list of novels.
 
 accessMode = {textual}  
-accessModeSufficient = {textual}  
-                       {auditory}  
-                       {auditory, textual}
+accessModeSufficient =  
+{textual}  
+{auditory}  
+{auditory, textual}
 
 Notes: list of other novels not critical to use of the book.
 
@@ -22,12 +23,12 @@ A short story for children, with complementary illustrations.
 * **Case 2.A** - audio media overlays for the text of the story, but no description of illustrations.
 
 accessMode = {textual/primary, visual/secondary}  
-accessModeSufficient = {textual}  
-                       {textual, visual}  
-                       {auditory}  
-                       {auditory, visual}  
-                       {auditory, textual, visual}  
-                       {auditory, textual}
+accessModeSufficient =  
+{textual}  
+{textual, visual}  
+{auditory}  
+{auditory, visual}  
+{auditory, textual}
 
 Notes: Are illustrations critical to using the book? This assumes not.
 
@@ -36,6 +37,13 @@ Notes: Are illustrations critical to using the book? This assumes not.
 A text-book for high school students. It contains several aside boxes with e.g. tips or summaries. It also contains many technical drawings.
 
 * **Case 3.A** - audio media overlays for the main content, for side boxes, for long descriptions of technical drawings.
+
+accessMode = {textual/primary, visual/primary}  
+accessModeSufficient =  
+{textual, visual}  
+{auditory, visual}  
+{auditory, textual}  
+{auditory}  
 
 ## 4. "A history of French cinema" - book/magazine with video content
 
