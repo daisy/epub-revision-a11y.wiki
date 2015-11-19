@@ -69,7 +69,7 @@ An article published in a newspaper about famous writer John Doe, featuring audi
 * **Case 5.A** - audio media overlays for the textual content
 
 accessMode = {auditory/secondary, textual/primary}  
-accessModeSufficient = 
+accessModeSufficient =    
 {auditory}  
 {auditory, textual}  
 {textual}  
