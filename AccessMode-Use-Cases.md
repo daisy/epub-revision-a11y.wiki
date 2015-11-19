@@ -57,8 +57,10 @@ A book or magazine about famous French movies of the last century. The book feat
 accessMode = {auditory/primary, textual/primary, visual/primary}  
 accessModeSufficient =  
 {auditory, textual, visual}  
+{auditory, visual}
+{auditory}
 
-Notes: Assuming no audio descriptions or captions.
+Notes: Assuming no audio descriptions or captions. But if listening to clips (and text) is sufficient then {auditory} alone is sufficient. There are two kinds of audio here: the media overlay, which is really an access feature, and the audio in the clips, which is primary content. Don't have a good way to express that except in accessModeSufficient.
 
 ## 5. "An interview of John Doe" - a newspaper interview with audio excerpts
 
