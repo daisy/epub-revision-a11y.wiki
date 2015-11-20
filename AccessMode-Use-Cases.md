@@ -76,7 +76,7 @@ accessModeSufficient =
 
 Notes: Assuming the article conveys the information in the recorded excerpts. If the audio excerpts contain significant new material, then {textual} is not sufficient.
 
-
+## 6. "An Audio-only publication with skippable structures
 * **Case 6.A** - audio-only media overlays (full audio sync with partial text) for main content, while skippable elements like footnotes, sidebars, rearnotes etc. are in text form
 
 accessMode = {auditory/primary, textual/secondary}  
