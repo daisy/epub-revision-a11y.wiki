@@ -8,7 +8,7 @@ A publication of prose narrative, with no illustration. After the main content, 
 
 * **Case 1.A** - audio media overlays for the main content but not for the back-of-the-book list of novels.
 
-accessMode = {textual}  
+accessMode = {textual/primary, auditory/primary}  
 accessModeSufficient =  
 {textual}  
 {auditory}  
@@ -22,7 +22,7 @@ A short story for children, with complementary illustrations.
 
 * **Case 2.A** - audio media overlays for the text of the story, but no description of illustrations.
 
-accessMode = {textual/primary, visual/secondary}  
+accessMode = {textual/primary, auditory/primary, visual/secondary}  
 accessModeSufficient =  
 {textual}  
 {textual, visual}  
@@ -38,7 +38,7 @@ A text-book for high school students. It contains several aside boxes with e.g. 
 
 * **Case 3.A** - audio media overlays for the main content, for side boxes, for long descriptions of technical drawings.
 
-accessMode = {textual/primary, visual/primary}  
+accessMode = {textual/primary, auditory/primary, visual/primary}  
 accessFeature = {longDescription}  
 accessModeSufficient =  
 {textual, visual}  
@@ -75,3 +75,12 @@ accessModeSufficient =
 {textual}  
 
 Notes: Assuming the article conveys the information in the recorded excerpts. If the audio excerpts contain significant new material, then {textual} is not sufficient.
+
+
+* **Case 6.A** - audio-only media overlays (full audio sync with partial text) for main content, while skippable elements like footnotes, sidebars, rearnotes etc. are in text form
+
+accessMode = {auditory/primary, textual/secondary}  
+accessModeSufficient =    
+{auditory}  
+{auditory, textual}  
+{textual}  
