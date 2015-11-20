@@ -14,7 +14,7 @@ accessModeSufficient =
 {auditory}  
 {auditory, textual}
 
-Notes: List of other novels not critical to use of the book. Should we have an accessFeature for the audio overlays? Or are they main content and belong in accessMode?
+Notes: List of other novels not critical to use of the book.
 
 ## 2. "Alice in Wonderland" – Children's book with illustrations
 
@@ -29,6 +29,7 @@ accessModeSufficient =
 {auditory}  
 {auditory, visual}  
 {auditory, textual}
+{auditory, textual, visual}
 
 Notes: Are illustrations critical to using the book? This assumes not.
 
