@@ -28,7 +28,7 @@ accessModeSufficient =
 {textual, visual}  
 {auditory}  
 {auditory, visual}  
-{auditory, textual}
+{auditory, textual}  
 {auditory, textual, visual}
 
 Notes: Are illustrations critical to using the book? This assumes not.
