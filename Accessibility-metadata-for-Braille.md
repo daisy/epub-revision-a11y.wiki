@@ -49,7 +49,7 @@
 <li>braille/chemestry
 </li>
 <li>braille/computer
-<li>
+</li>
 <li>braille/symbolic
 </li>
 </ul>
