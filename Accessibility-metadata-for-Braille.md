@@ -29,7 +29,7 @@
 <!-- This could be extended to cover additional levels of contraction of different naming conventions. The term is agnostic in that it implies whatever meaning is appropriate for the gien region or language metadata.-->
 </ul>
 </li>
-<braille/unified
+<li>braille/unified
 <!-- Braille that combines literary and mathmatics into a unified code.-->
 <ul><li>braille/unified/contracted</li>
 <li>braille/unified/uncontracted</li>
