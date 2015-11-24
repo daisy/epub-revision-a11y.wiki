@@ -30,8 +30,17 @@
 </ul>
 </li>
 <braille/unified
+<!-- Braille that combines literary and mathmatics into a unified code.-->
+<ul><li>braille/unified/contracted</li>
+<li>braille/unified/uncontracted</li>
+</ul>
 </li>
 <li>braille/math
+<ul>
+<li>braille/math/nemeth</li>
+<li>braille/math/uk</li>
+<li>braille/math/marburg</li>
+</ul>
 </li>
 <li>braille/music
 </li>
@@ -41,6 +50,8 @@
 </li>
 <li>braille/computer
 <li>
+<li>braille/symbolic
+</li>
 </ul>
 </li>
 </ul>
