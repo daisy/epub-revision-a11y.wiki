@@ -31,8 +31,8 @@
 </li>
 <li>braille/unified
 <!-- Braille that combines literary and mathmatics into a unified code.-->
-<ul><li>braille/unified/contracted</li>
-<li>braille/unified/uncontracted</li>
+<ul><li>braille/unified/uncontracted</li>
+<li>braille/unified/contracted</li>
 </ul>
 </li>
 <li>braille/math
@@ -49,6 +49,10 @@
 <li>braille/chemestry
 </li>
 <li>braille/computer
+<ul>
+<li>6-dot</li>
+<li>8-dot</li>
+</ul>
 </li>
 <li>braille/symbolic
 </li>
