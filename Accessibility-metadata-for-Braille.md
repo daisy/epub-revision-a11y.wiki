@@ -12,3 +12,35 @@
 <li>Identify the Braille rendition in a multiple rendition publication.</li>
 <li>Inline metadata to inform the user about the language, grade and Braille code for a block of Braille in publication. For example, it is possible that chunks of music Braille code is used in one or more blocks in a publication.</li>
 </ol>
+
+
+<h2>Proposed Properties</h2>
+
+<p>Our intent here is to conform to the metadata schema used by <a href="https://schema.org/">Schema.org</a>. We hope to abstract the general codes and types so that, along with the language metadata, search engines can present to a user documents containing the correct language and braille codes desired. The properties listed below are not considered to be comprehensive. We hope to gather feedback so that the list becomes more comprehensive over time.</p>
+
+<ul>
+<li>braille 
+<ul><li>braille/literary
+<ul><li>braille/literary/uncontracted</li>
+<li>braille/literary/contracted</li>
+<li>braille/literary/grade-0</li>
+<li>braille/literary/grade-1</li>
+<li>braille/literary/grade-2</li>
+<!-- This could be extended to cover additional levels of contraction of different naming conventions. The term is agnostic in that it implies whatever meaning is appropriate for the gien region or language metadata.-->
+</ul>
+</li>
+<braille/unified
+</li>
+<li>braille/math
+</li>
+<li>braille/music
+</li>
+<li>braille/phonetic
+</li>
+<li>braille/chemestry
+</li>
+<li>braille/computer
+<li>
+</ul>
+</li>
+</ul>
