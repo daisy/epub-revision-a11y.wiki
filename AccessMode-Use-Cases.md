@@ -60,7 +60,7 @@ accessModeSufficient =
 {auditory}  
 {textual}
 
-Notes: Difference from #.B is that long descriptions are accessible for text-only readers. Don't have a good way to express that difference except in accessModeSufficient. 
+Notes: Difference from 3.B is that long descriptions are accessible for text-only readers. Don't have a good way to express that difference except in accessModeSufficient. 
 
 
 ## 4. "A history of French cinema" - book/magazine with video content
