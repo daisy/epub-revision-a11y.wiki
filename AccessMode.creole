@@ -27,3 +27,21 @@ Property name: accessModeCombination
 Definition: set of resource characteristics through which all the intellectual content of a resource is communicated and full interoperability is facilitated   
 
 Notes: A sufficient combination of accessModes that allow for interaction with all the content of a resource is indicated by a set of accessModes as values for the accessModeCombination term. There is likely to be more than one set of accessModes and hence multiple accessModeCombination value sets.
+
+**Proposal from JongHyoun Kim of Kaywon University of Art and Design, Korea**
+
+Basically, the accessMode property of AfA has a value range of { auditory | tactile | textual | visual | olfactory }
+
+Introduce COMMA(,) separator to group a resource as primary/secondary/other
+
+# COMMA(,) separates which values are primary, secondary or other.
+# {auditory, textual | visual} denotes this resource supports three access modes where auditory is primary and textual and visual is secondary.
+# {, auditory | textual} means NO primary and both are secondary.
+# {textual, auditory, tactile} denotes textual is primary, auditory is secondary and (if it is meaningful) tactile is other partial.
+
+JUST COMMA, it is simple, expandable and causes ZERO complexity in mode combination, an inappreciable affect to AfA’s accessMode specification
+
+# It is simple and intuitive.
+# There is no additional work whenever the value of access mode is inserted/updated/removed.
+# It has frozen complexity regardless of the number mode values and their possible combinations.
+# It is very close to AfA’s accessMode specification.
