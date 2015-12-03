@@ -85,3 +85,11 @@ accessModeSufficient =
 {auditory}  
 {auditory, textual}  
 {textual}  
+
+
+## 7. "Graphic Novel"
+* **Case 7.A** - a graphic novel where both graphics and text are primary but not sufficient
+
+accessMode = {textual/primary, visual/primary}  
+accessModeSufficient =    
+{textual, visual}
