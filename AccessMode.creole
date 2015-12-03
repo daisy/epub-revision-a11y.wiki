@@ -15,3 +15,9 @@ A list of single or combined accessModes that are sufficient to understand all t
 |partial text/full-audio ebook|(auditory, textual)|as appropriate i.e. (tableOfContents)|(auditory), (auditory, textual)|
 |mainly text ebook with image description|(textual, visual)|(alternativeText)|(textual), (textual, visual)|
 |mainly text ebook lacking image description|(textual, visual)| |(textual, visual)|
+
+**Proposal from Liddy Nevile, Schema.org participant**
+Liddy proposes the following term name and definition  
+Property name: accessModeCombination  
+Definition: set of resource characteristics through which all the intellectual content of a resource is communicated and full interoperability is facilitated  
+Notes: A sufficient combination of accessModes that allow for interaction with all the content of a resource is indicated by a set of accessModes as values for the accessModeCombination term (5.5). There is likely to be more than one set of accessModes and hence multiple accessModeCombination value sets.
