@@ -37,7 +37,7 @@ Notes: Are illustrations critical to using the book? This assumes not.
 
 A text-book for high school students. It contains several aside boxes with e.g. tips or summaries. It also contains many technical drawings.
 
-* **Case 3.A** - audio media overlays for the main content, for side boxes, for long descriptions of technical drawings.
+* **Case 3.A** - audio media overlays for the main content, for side boxes, and for long descriptions of technical drawings.
 
 accessMode = {textual/primary, auditory/primary, visual/primary}  
 accessFeature = {longDescription}  
@@ -48,6 +48,20 @@ accessModeSufficient =
 {auditory}  
 
 Notes: If audio of longDescriptions but no text for them, then not accessible for text-only readers. Don't have a good way to express that except in accessModeSufficient. 
+
+* **Case 3.B** - audio media overlays for the main content, for side boxes, and for long descriptions of technical drawings. Long descriptions also available in text form.
+
+accessMode = {textual/primary, auditory/primary, visual/primary}  
+accessFeature = {longDescription}  
+accessModeSufficient =  
+{textual, visual}  
+{auditory, visual}  
+{auditory, textual}  
+{auditory}  
+{textual}
+
+Notes: Difference from #.B is that long descriptions are accessible for text-only readers. Don't have a good way to express that difference except in accessModeSufficient. 
+
 
 ## 4. "A history of French cinema" - book/magazine with video content
 
