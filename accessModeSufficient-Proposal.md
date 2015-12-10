@@ -1,4 +1,117 @@
-Proposal: Create a new metadata property called **accessModeSufficient**
+**Proposal:** Create a new metadata property called **accessModeSufficient**  
 Proposed to: Schema.org and IMS Global Learning Consortium
 
-Definition: A list of single or combined accessModes that are sufficient to understand all the intellectual content of a resource.
+**Definition:** A list of single or combined accessModes that are sufficient to understand all the intellectual content of a resource.
+
+**Proposal:** Add the metadata property **accessMode**, which exists in other specifications, to Schema.org  
+Proposed to: Schema.org
+
+Used with (or separate from) the accessMode metadata property, accessModeSufficient takes into account both what access modes are present, and what accessibility features are present, to convey the list of all possible ways to access a resource. 
+
+Use cases are presented to elaborate on this functionality.
+
+## 1. "Moby Dick" – Novel 
+
+A publication of prose narrative, with no illustration. After the main content, it contains an informative list of novels from the same author.
+
+* **Case 1.A** - audio media overlays for the main content but not for the back-of-the-book list of novels.
+
+accessMode = {textual, auditory}  
+accessModeSufficient =  
+{textual}  
+{auditory}  
+{auditory, textual}
+
+Notes: List of other novels not critical to use of the book.
+
+## 2. "Alice in Wonderland" – Children's book with illustrations
+
+A short story for children, with complementary illustrations.
+
+* **Case 2.A** - audio media overlays for the text of the story, but no description of illustrations.
+
+accessMode = {textual/primary, auditory/primary, visual/secondary}  
+accessModeSufficient =  
+{textual}  
+{textual, visual}  
+{auditory}  
+{auditory, visual}  
+{auditory, textual}  
+{auditory, textual, visual}
+
+Notes: Are illustrations critical to using the book? This assumes not.
+
+## 3. "Physics book" a text-book with many asides and technical drawings
+
+A text-book for high school students. It contains several aside boxes with e.g. tips or summaries. It also contains many technical drawings.
+
+* **Case 3.A** - audio media overlays for the main content, for side boxes, and for long descriptions of technical drawings.
+
+accessMode = {textual/primary, auditory/primary, visual/primary}  
+accessFeature = {longDescription}  
+accessModeSufficient =  
+{textual, visual}  
+{auditory, visual}  
+{auditory, textual}  
+{auditory}  
+
+Notes: If audio of longDescriptions but no text for them, then not accessible for text-only readers. Don't have a good way to express that except in accessModeSufficient. 
+
+* **Case 3.B** - audio media overlays for the main content, for side boxes, and for long descriptions of technical drawings. Long descriptions also available in text form.
+
+accessMode = {textual/primary, auditory/primary, visual/primary}  
+accessFeature = {longDescription}  
+accessModeSufficient =  
+{textual, visual}  
+{auditory, visual}  
+{auditory, textual}  
+{auditory}  
+{textual}
+
+Notes: Difference from 3.B is that long descriptions are accessible for text-only readers. Don't have a good way to express that difference except in accessModeSufficient. 
+
+
+## 4. "A history of French cinema" - book/magazine with video content
+
+A book or magazine about famous French movies of the last century. The book features many video excerpts of movies.
+
+* **Case 4.A** - audio media overlays for the textual content, not for the video
+
+accessMode = {auditory/primary, textual/primary, visual/primary}  
+accessModeSufficient =  
+{auditory, textual, visual}  
+{auditory, visual}  
+{auditory}
+
+Notes: Assuming no audio descriptions or captions. But if listening to clips (and text) is sufficient then {auditory} alone is sufficient. If the clips are not comprehensible without audio description, then {auditory} is not sufficient. There are two kinds of audio here: the media overlay, which may be an access feature that we don't have a name for, and the audio in the clips, which is primary content. Don't have a good way to express that except in accessModeSufficient.
+
+## 5. "An interview of John Doe" - a newspaper interview with audio excerpts
+
+An article published in a newspaper about famous writer John Doe, featuring audio excerpts of the recorded interview.
+
+* **Case 5.A** - audio media overlays for the textual content
+
+accessMode = {auditory/secondary, textual/primary}  
+accessModeSufficient =    
+{auditory}  
+{auditory, textual}  
+{textual}  
+
+Notes: Assuming the article conveys the information in the recorded excerpts. If the audio excerpts contain significant new material, then {textual} is not sufficient.
+
+## 6. "An Audio-only publication with skippable structures
+* **Case 6.A** - audio-only media overlays (full audio sync with partial text) for main content, while skippable elements like footnotes, sidebars, rearnotes etc. are in text form
+
+accessMode = {auditory/primary, textual/secondary}  
+accessModeSufficient =    
+{auditory}  
+{auditory, textual}  
+{textual}  
+
+
+## 7. "Graphic Novel"
+* **Case 7.A** - a graphic novel where both graphics and text are primary but not sufficient
+
+accessMode = {textual/primary, visual/primary}  
+accessModeSufficient =    
+{textual, visual}
