@@ -21,7 +21,7 @@ accessModeSufficient = {textual}
 accessModeSufficient = {auditory}  
 accessModeSufficient = {auditory, textual}
 
-Notes: List of other novels not critical to use of the book.
+Notes: The list of other novels is not critical to use of the book.
 
 ## 2. "Alice in Wonderland" – Children's book with illustrations
 
@@ -29,7 +29,7 @@ A short story for children, with complementary illustrations.
 
 * **Case 2.A** - audio media overlays for the text of the story, but no description of illustrations.
 
-accessMode = {textual/primary, auditory/primary, visual/secondary}  
+accessMode = {textual, auditory, visual}  
 accessModeSufficient = {textual}  
 accessModeSufficient = {textual, visual}  
 accessModeSufficient = {auditory}  
@@ -37,7 +37,7 @@ accessModeSufficient = {auditory, visual}
 accessModeSufficient = {auditory, textual}  
 accessModeSufficient = {auditory, textual, visual}
 
-Notes: This assumes that illustrations are not critical to using this book.
+Notes: The illustrations are not critical to using this book.
 
 ## 3. "Physics book" a text-book with many asides and technical drawings
 
@@ -45,24 +45,24 @@ A text-book for high school students. It contains several aside boxes with e.g. 
 
 * **Case 3.A** - audio media overlays for the main content, for side boxes, and for long descriptions of technical drawings.
 
-accessMode = {textual/primary, auditory/primary, visual/primary}  
-accessFeature = {longDescription}  
-accessModeSufficient = {textual, visual}  
-accessModeSufficient = {auditory, visual}  
-accessModeSufficient = {auditory, textual}  
+accessMode = {auditory, textual, visual}  
+accessibilityFeature = {longDescription}  
 accessModeSufficient = {auditory}  
+accessModeSufficient = {auditory, visual}  
+accessModeSufficient = {auditory, textual}
+accessModeSufficient = {textual, visual}  
 
-Notes: If longDescriptions are provided in audio but not in text, then the book is not accessible for text-only readers. There is no good way to express that except in accessModeSufficient. Note that {textual} is not one of the accessModeSufficient values.
+Notes: If longDescriptions are provided in audio but not in text, then the book is not accessible for text-only readers. There is no good way to express that except in accessModeSufficient. Note that accessModeSufficient = {textual} is not one of the accessModeSufficient values.
 
 * **Case 3.B** - audio media overlays for the main content, for side boxes, and for long descriptions of technical drawings. Long descriptions also available in text form.
 
-accessMode = {textual/primary, auditory/primary, visual/primary}  
-accessFeature = {longDescription}  
-accessModeSufficient = {textual, visual}  
-accessModeSufficient = {auditory, visual}  
-accessModeSufficient = {auditory, textual}  
+accessMode = {auditory, textual, visual} 
+accessibilityFeature = {longDescription}  
 accessModeSufficient = {auditory}  
+accessModeSufficient = {auditory, textual}  
+accessModeSufficient = {auditory, visual}  
 accessModeSufficient = {textual}
+accessModeSufficient = {textual, visual}  
 
 Notes: The difference from 3.B is that long descriptions are accessible for text-only readers. This is expressed by accessModeSufficient = {textual}.
 
