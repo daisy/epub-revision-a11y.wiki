@@ -17,9 +17,9 @@ A publication of prose narrative, with no illustration. After the main content, 
 * **Case 1.A** - audio media overlays for the main content but not for the back-of-the-book list of novels.
 
 accessMode = {textual, auditory}  
-accessModeSufficient = {textual}  
-accessModeSufficient = {auditory}  
-accessModeSufficient = {auditory, textual}
+accessModeSufficient = {textual}  [entire book can be read using only text]  
+accessModeSufficient = {auditory} [entire book can be listened to]  
+accessModeSufficient = {auditory, textual} [entire book can be read using a combination of reading text and listening to audio]
 
 Notes: The list of other novels is not critical to use of the book.
 
@@ -30,12 +30,12 @@ A short story for children, with complementary illustrations.
 * **Case 2.A** - audio media overlays for the text of the story, but no description of illustrations.
 
 accessMode = {textual, auditory, visual}  
-accessModeSufficient = {textual}  
-accessModeSufficient = {textual, visual}  
-accessModeSufficient = {auditory}  
-accessModeSufficient = {auditory, visual}  
-accessModeSufficient = {auditory, textual}  
-accessModeSufficient = {auditory, textual, visual}
+accessModeSufficient = {textual} [entire book can be read using only text]  
+accessModeSufficient = {textual, visual} [entire book can be read using text and looking at visuals]  
+accessModeSufficient = {auditory} [entire book can be listened to]  
+accessModeSufficient = {auditory, visual} [entire book can be listened to while looking at visuals]  
+accessModeSufficient = {auditory, textual} [entire book can be read using a combination of reading text and listening to audio]  
+accessModeSufficient = {auditory, textual, visual} [entire book can be read using a combination of reading text and listening to audio while looking at the visuals]  
 
 Notes: The illustrations are not critical to using this book.
 
