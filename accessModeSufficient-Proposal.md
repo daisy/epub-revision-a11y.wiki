@@ -52,7 +52,7 @@ A text-book for high school students. It contains several aside boxes with e.g. 
 `accessModeSufficient = {auditory, textual}`  
 `accessModeSufficient = {textual, visual}`  
 
-Notes: If longDescriptions are provided in audio but not in text, then the book is not accessible for text-only readers. There is no good way to express that except in accessModeSufficient. Note that accessModeSufficient = {textual} is not one of the accessModeSufficient values.
+Notes: If longDescriptions are provided in audio but not in text, then the book is not accessible for text-only readers. There is no good way to express that except in accessModeSufficient. Note that `accessModeSufficient = {textual}` is not one of the accessModeSufficient values.
 
 * **Case 3.B** - audio media overlays for the main content, for side boxes, and for long descriptions of technical drawings. Long descriptions also available in text form.
 
@@ -64,7 +64,7 @@ Notes: If longDescriptions are provided in audio but not in text, then the book 
 `accessModeSufficient = {textual}`  
 `accessModeSufficient = {textual, visual}`
 
-Notes: The difference from 3.B is that long descriptions are accessible for text-only readers. This is expressed by accessModeSufficient = {textual}.
+Notes: The difference from 3.A is that long descriptions are accessible for text-only readers. This is expressed by `accessModeSufficient = {textual}`.
 
 
 ## 4. "A history of French cinema" - book/magazine with video content
@@ -73,12 +73,12 @@ A book or magazine about famous French movies of the last century. The book feat
 
 * **Case 4.A** - audio media overlays for the textual content, not for the video
 
-accessMode = {auditory, textual, visual}  
-accessModeSufficient = {auditory, textual, visual}  
-accessModeSufficient = {auditory, visual}  
-accessModeSufficient = {auditory}  
+`accessMode = {auditory, textual, visual}`  
+`accessModeSufficient = {auditory, textual, visual}`  
+`accessModeSufficient = {auditory, visual}`  
+`accessModeSufficient = {auditory}`  
 
-Notes: Assuming no audio descriptions or captions. But if listening to clips (and text) is sufficient then {auditory} alone is sufficient. If the clips are not comprehensible without audio description, then {auditory} is not sufficient. There are two kinds of audio here: the media overlay, which may be an access feature that we don't have a name for, and the audio in the clips, which is primary content. Don't have a good way to express that except in accessModeSufficient.
+Notes: Assuming no audio descriptions or captions. But if listening to clips (and text) is sufficient then `accessModeSufficient = {auditory}` is true. If the clips are not comprehensible without audio description, then `{auditory}` is not sufficient. There are two kinds of audio here: the media overlay, which may be an access feature that we don't have a name for, and the audio in the clips, which is primary content. We don't have a good way to express that except in `accessModeSufficient`.
 
 ## 5. "An interview of John Doe" - a newspaper interview with audio excerpts
 
@@ -86,24 +86,24 @@ An article published in a newspaper about famous writer John Doe, featuring audi
 
 * **Case 5.A** - audio media overlays for the textual content
 
-accessMode = {auditory, textual}  
-accessModeSufficient = {auditory}  
-accessModeSufficient = {auditory, textual}  
-accessModeSufficient = {textual}  
+`accessMode = {auditory, textual}`  
+`accessModeSufficient = {auditory}`  
+`accessModeSufficient = {auditory, textual}`  
+`accessModeSufficient = {textual}`  
 
-Notes: Assuming the article conveys the information in the recorded excerpts. If the audio excerpts contain significant new material, then {textual} is not sufficient.
+Notes: Assuming the article conveys the information in the recorded excerpts. If the audio excerpts contain significant new material, then `accessModeSufficient = {textual}` is not true.
 
 ## 6. "An Audio-only publication with skippable structures
 * **Case 6.A** - audio-only media overlays (full audio sync with partial text) for main content, while skippable elements like footnotes, sidebars, rearnotes etc. are in text form
 
-accessMode = {auditory, textual}  
-accessModeSufficient = {auditory}  
-accessModeSufficient = {auditory, textual}  
-accessModeSufficient = {textual}  
+`accessMode = {auditory, textual}`  
+`accessModeSufficient = {auditory}`  
+`accessModeSufficient = {auditory, textual}`  
+`accessModeSufficient = {textual}`  
 
 
 ## 7. "Graphic Novel"
 * **Case 7.A** - a graphic novel where both graphics and text are integral to the content and neither is sufficient alone
 
-accessMode = {textual, visual}  
-accessModeSufficient = {textual, visual}
+`accessMode = {textual, visual}`  
+`accessModeSufficient = {textual, visual}`  
