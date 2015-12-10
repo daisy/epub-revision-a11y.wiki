@@ -1,10 +1,10 @@
 **Proposal:** Create a new metadata property called **accessModeSufficient**  
 Proposed to: Schema.org and IMS Global Learning Consortium
-
 **Definition:** A list of single or combined accessModes that are sufficient to understand all the intellectual content of a resource.
 
 **Proposal:** Add the metadata property **accessMode**, which exists in other specifications, to Schema.org  
-Proposed to: Schema.org
+Proposed to: Schema.org  
+**Definition:** The human sensory perceptual system or cognitive faculty through which a person may process or perceive information.
 
 Used with (or separate from) the accessMode metadata property, accessModeSufficient takes into account both what access modes are present, and what accessibility features are present, to convey the list of all possible ways to access a resource. 
 
@@ -17,10 +17,9 @@ A publication of prose narrative, with no illustration. After the main content, 
 * **Case 1.A** - audio media overlays for the main content but not for the back-of-the-book list of novels.
 
 accessMode = {textual, auditory}  
-accessModeSufficient =  
-{textual}  
-{auditory}  
-{auditory, textual}
+accessModeSufficient = {textual}  
+accessModeSufficient = {auditory}  
+accessModeSufficient = {auditory, textual}
 
 Notes: List of other novels not critical to use of the book.
 
@@ -31,15 +30,14 @@ A short story for children, with complementary illustrations.
 * **Case 2.A** - audio media overlays for the text of the story, but no description of illustrations.
 
 accessMode = {textual/primary, auditory/primary, visual/secondary}  
-accessModeSufficient =  
-{textual}  
-{textual, visual}  
-{auditory}  
-{auditory, visual}  
-{auditory, textual}  
-{auditory, textual, visual}
+accessModeSufficient = {textual}  
+accessModeSufficient = {textual, visual}  
+accessModeSufficient = {auditory}  
+accessModeSufficient = {auditory, visual}  
+accessModeSufficient = {auditory, textual}  
+accessModeSufficient = {auditory, textual, visual}
 
-Notes: Are illustrations critical to using the book? This assumes not.
+Notes: This assumes that illustrations are not critical to using this book.
 
 ## 3. "Physics book" a text-book with many asides and technical drawings
 
@@ -49,26 +47,24 @@ A text-book for high school students. It contains several aside boxes with e.g. 
 
 accessMode = {textual/primary, auditory/primary, visual/primary}  
 accessFeature = {longDescription}  
-accessModeSufficient =  
-{textual, visual}  
-{auditory, visual}  
-{auditory, textual}  
-{auditory}  
+accessModeSufficient = {textual, visual}  
+accessModeSufficient = {auditory, visual}  
+accessModeSufficient = {auditory, textual}  
+accessModeSufficient = {auditory}  
 
-Notes: If audio of longDescriptions but no text for them, then not accessible for text-only readers. Don't have a good way to express that except in accessModeSufficient. 
+Notes: If longDescriptions are provided in audio but not in text, then the book is not accessible for text-only readers. There is no good way to express that except in accessModeSufficient. Note that {textual} is not one of the accessModeSufficient values.
 
 * **Case 3.B** - audio media overlays for the main content, for side boxes, and for long descriptions of technical drawings. Long descriptions also available in text form.
 
 accessMode = {textual/primary, auditory/primary, visual/primary}  
 accessFeature = {longDescription}  
-accessModeSufficient =  
-{textual, visual}  
-{auditory, visual}  
-{auditory, textual}  
-{auditory}  
-{textual}
+accessModeSufficient = {textual, visual}  
+accessModeSufficient = {auditory, visual}  
+accessModeSufficient = {auditory, textual}  
+accessModeSufficient = {auditory}  
+accessModeSufficient = {textual}
 
-Notes: Difference from 3.B is that long descriptions are accessible for text-only readers. Don't have a good way to express that difference except in accessModeSufficient. 
+Notes: The difference from 3.B is that long descriptions are accessible for text-only readers. This is expressed by accessModeSufficient = {textual}.
 
 
 ## 4. "A history of French cinema" - book/magazine with video content
