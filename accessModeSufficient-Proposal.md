@@ -1,12 +1,12 @@
-**Proposal:** Create a new metadata property called **accessModeSufficient**  
+**Proposal:** Create a new metadata property called `accessModeSufficient`  
 **Proposed to:** Schema.org and IMS Global Learning Consortium   
 **Definition:** A list of single or combined accessModes that are sufficient to understand all the intellectual content of a resource.
 
-**Proposal:** Add the metadata property **accessMode**, which exists in other specifications, to Schema.org  
+**Proposal:** Add the metadata property `accessMode`, which exists in other specifications, to Schema.org  
 **Proposed to:** Schema.org  
 **Definition:** The human sensory perceptual system or cognitive faculty through which a person may process or perceive information.
 
-Used with (or separate from) the accessMode metadata property, accessModeSufficient takes into account both what access modes are present, and what accessibility features are present, to convey the list of all possible ways to access a resource. 
+Used with (or separate from) the `accessMode` metadata property, `accessModeSufficient` takes into account both what access modes are present, and what accessibility features are present, to convey the list of all possible ways to access a resource. 
 
 Use cases are presented to elaborate on this functionality.
 
@@ -16,10 +16,10 @@ A publication of prose narrative, with no illustration. After the main content, 
 
 * **Case 1.A** - audio media overlays for the main content but not for the back-of-the-book list of novels.
 
-accessMode = {textual, auditory}  
-accessModeSufficient = {textual}  [entire book can be read using only text]  
-accessModeSufficient = {auditory} [entire book can be listened to]  
-accessModeSufficient = {auditory, textual} [entire book can be read using a combination of reading text and listening to audio]
+`accessMode = {textual, auditory}`  
+`accessModeSufficient = {textual}`  [entire book can be read using only text]  
+`accessModeSufficient = {auditory}` [entire book can be listened to]  
+`accessModeSufficient = {auditory, textual}` [entire book can be read using a combination of reading text and listening to audio]
 
 Notes: The list of other novels is not critical to use of the book.
 
