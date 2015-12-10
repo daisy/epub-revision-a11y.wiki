@@ -49,7 +49,7 @@ accessMode = {auditory, textual, visual}
 accessibilityFeature = {longDescription}  
 accessModeSufficient = {auditory}  
 accessModeSufficient = {auditory, visual}  
-accessModeSufficient = {auditory, textual}
+accessModeSufficient = {auditory, textual}  
 accessModeSufficient = {textual, visual}  
 
 Notes: If longDescriptions are provided in audio but not in text, then the book is not accessible for text-only readers. There is no good way to express that except in accessModeSufficient. Note that accessModeSufficient = {textual} is not one of the accessModeSufficient values.
@@ -61,7 +61,7 @@ accessibilityFeature = {longDescription}
 accessModeSufficient = {auditory}  
 accessModeSufficient = {auditory, textual}  
 accessModeSufficient = {auditory, visual}  
-accessModeSufficient = {textual}
+accessModeSufficient = {textual}  
 accessModeSufficient = {textual, visual}  
 
 Notes: The difference from 3.B is that long descriptions are accessible for text-only readers. This is expressed by accessModeSufficient = {textual}.
