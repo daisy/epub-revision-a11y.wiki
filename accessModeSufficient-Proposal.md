@@ -103,7 +103,7 @@ accessModeSufficient = {textual}
 
 
 ## 7. "Graphic Novel"
-* **Case 7.A** - a graphic novel where both graphics and text are primary but not sufficient
+* **Case 7.A** - a graphic novel where both graphics and text are integral to the content and neither is sufficient alone
 
 accessMode = {textual, visual}  
 accessModeSufficient = {textual, visual}
