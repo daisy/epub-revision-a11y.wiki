@@ -96,16 +96,14 @@ Notes: Assuming the article conveys the information in the recorded excerpts. If
 ## 6. "An Audio-only publication with skippable structures
 * **Case 6.A** - audio-only media overlays (full audio sync with partial text) for main content, while skippable elements like footnotes, sidebars, rearnotes etc. are in text form
 
-accessMode = {auditory/primary, textual/secondary}  
-accessModeSufficient =    
-{auditory}  
-{auditory, textual}  
-{textual}  
+accessMode = {auditory, textual}  
+accessModeSufficient = {auditory}  
+accessModeSufficient = {auditory, textual}  
+accessModeSufficient = {textual}  
 
 
 ## 7. "Graphic Novel"
 * **Case 7.A** - a graphic novel where both graphics and text are primary but not sufficient
 
-accessMode = {textual/primary, visual/primary}  
-accessModeSufficient =    
-{textual, visual}
+accessMode = {textual, visual}  
+accessModeSufficient = {textual, visual}
