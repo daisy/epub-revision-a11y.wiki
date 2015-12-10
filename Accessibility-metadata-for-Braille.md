@@ -21,17 +21,18 @@
 <ul>
 <li>braille 
 <ul><li>braille/literary
-<ul><li>braille/literary/uncontracted</li>
+<ul>
+<li>braille/literary/uncontracted</li>
+<li>braille/literary/partially-contracted</li>
 <li>braille/literary/contracted</li>
-<li>braille/literary/grade-0</li>
-<li>braille/literary/grade-1</li>
-<li>braille/literary/grade-2</li>
 <!-- This could be extended to cover additional levels of contraction of different naming conventions. The term is agnostic in that it implies whatever meaning is appropriate for the gien region or language metadata.-->
 </ul>
 </li>
 <li>braille/unified
 <!-- Braille that combines literary and mathmatics into a unified code.-->
-<ul><li>braille/unified/uncontracted</li>
+<ul>
+<li>braille/unified/uncontracted</li>
+<li>braille/unified/partially-contracted</li>
 <li>braille/unified/contracted</li>
 </ul>
 </li>
