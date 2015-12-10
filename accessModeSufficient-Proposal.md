@@ -56,7 +56,7 @@ Notes: If longDescriptions are provided in audio but not in text, then the book 
 
 * **Case 3.B** - audio media overlays for the main content, for side boxes, and for long descriptions of technical drawings. Long descriptions also available in text form.
 
-accessMode = {auditory, textual, visual} 
+accessMode = {auditory, textual, visual}   
 accessibilityFeature = {longDescription}  
 accessModeSufficient = {auditory}  
 accessModeSufficient = {auditory, textual}  
