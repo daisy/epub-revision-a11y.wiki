@@ -1,9 +1,9 @@
 **Proposal:** Create a new metadata property called **accessModeSufficient**  
-Proposed to: Schema.org and IMS Global Learning Consortium
+**Proposed to:** Schema.org and IMS Global Learning Consortium   
 **Definition:** A list of single or combined accessModes that are sufficient to understand all the intellectual content of a resource.
 
 **Proposal:** Add the metadata property **accessMode**, which exists in other specifications, to Schema.org  
-Proposed to: Schema.org  
+**Proposed to:** Schema.org  
 **Definition:** The human sensory perceptual system or cognitive faculty through which a person may process or perceive information.
 
 Used with (or separate from) the accessMode metadata property, accessModeSufficient takes into account both what access modes are present, and what accessibility features are present, to convey the list of all possible ways to access a resource. 
