@@ -86,11 +86,10 @@ An article published in a newspaper about famous writer John Doe, featuring audi
 
 * **Case 5.A** - audio media overlays for the textual content
 
-accessMode = {auditory/secondary, textual/primary}  
-accessModeSufficient =    
-{auditory}  
-{auditory, textual}  
-{textual}  
+accessMode = {auditory, textual}  
+accessModeSufficient = {auditory}  
+accessModeSufficient = {auditory, textual}  
+accessModeSufficient = {textual}  
 
 Notes: Assuming the article conveys the information in the recorded excerpts. If the audio excerpts contain significant new material, then {textual} is not sufficient.
 
