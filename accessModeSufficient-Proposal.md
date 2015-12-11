@@ -10,7 +10,7 @@ Used with (or separate from) the `accessMode` metadata property, `accessModeSuff
 
 Both properties are repeatable; `accessMode` generally doesn't need more than one instance, while `accessModeSufficient` often does. The order of the properties and the order of the terms within a property are not meaningful.
 
-Use cases are presented to elaborate on this functionality.
+Use cases are presented to elaborate on this functionality. For each use case, each instance of `accessModeSufficient` is followed by a plain text description of what that line signifies.
 
 ## 1. "Moby Dick" – Novel 
 
