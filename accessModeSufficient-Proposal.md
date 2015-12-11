@@ -47,10 +47,10 @@ A text-book for high school students. It contains several aside boxes with e.g. 
 
 `accessMode = {auditory, textual, visual}`  
 `accessibilityFeature = {longDescription}`  
-`accessModeSufficient = {auditory}`  
-`accessModeSufficient = {auditory, visual}`  
-`accessModeSufficient = {auditory, textual}`  
-`accessModeSufficient = {textual, visual}`  
+`accessModeSufficient = {auditory}`  [entire book can be listened to]  
+`accessModeSufficient = {auditory, textual}` [entire book can be read using a combination of reading text and listening to audio]  
+`accessModeSufficient = {auditory, visual}` [entire book can be listened to while looking at visuals]  
+`accessModeSufficient = {textual, visual}` [entire book can be read using text and looking at visuals]  
 
 Notes: If longDescriptions are provided in audio but not in text, then the book is not accessible for text-only readers. There is no good way to express that except in accessModeSufficient. Note that `accessModeSufficient = {textual}` is not one of the accessModeSufficient values.
 
@@ -58,11 +58,11 @@ Notes: If longDescriptions are provided in audio but not in text, then the book 
 
 `accessMode = {auditory, textual, visual}`  
 `accessibilityFeature = {longDescription}`  
-`accessModeSufficient = {auditory}`  
-`accessModeSufficient = {auditory, textual}`  
-`accessModeSufficient = {auditory, visual}`  
-`accessModeSufficient = {textual}`  
-`accessModeSufficient = {textual, visual}`
+`accessModeSufficient = {auditory}`  [entire book can be listened to]  
+`accessModeSufficient = {auditory, textual}` [entire book can be read using a combination of reading text and listening to audio]  
+`accessModeSufficient = {auditory, visual}` [entire book can be listened to while looking at visuals]  
+`accessModeSufficient = {textual}` [entire book can be read using only text]  
+`accessModeSufficient = {textual, visual}` [entire book can be read using text and looking at visuals]  
 
 Notes: The difference from 3.A is that long descriptions are accessible for text-only readers. This is expressed by `accessModeSufficient = {textual}`.
 
