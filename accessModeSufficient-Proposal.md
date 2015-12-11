@@ -110,7 +110,6 @@ Notes: Assuming the article conveys the information in the recorded excerpts. If
 `accessibilityFeature = {mediaOverlay}`  
 `accessModeSufficient = {auditory}` [entire book can be listened to]  
 `accessModeSufficient = {auditory, textual}` [entire book can be read using a combination of reading text and listening to audio]  
-`accessModeSufficient = {textual}` [entire book can be read using only text]  
 
 
 ## 7. "Graphic Novel"
