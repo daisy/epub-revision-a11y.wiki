@@ -47,7 +47,7 @@ A short story for children, with complementary illustrations.
 
 Notes: The illustrations are not critical to using this book.
 
-## 3. "Physics book" - A text-book with many asides and technical drawings
+## 3. "Physics book" - A textbook with many asides and technical drawings
 
 A text-book for high school students. It contains several aside boxes with e.g. tips or summaries. It also contains many technical drawings.
 
