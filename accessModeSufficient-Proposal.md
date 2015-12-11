@@ -47,7 +47,7 @@ A short story for children, with complementary illustrations.
 
 Notes: The illustrations are not critical to using this book.
 
-## 3. "Physics book" a text-book with many asides and technical drawings
+## 3. "Physics book" - A text-book with many asides and technical drawings
 
 A text-book for high school students. It contains several aside boxes with e.g. tips or summaries. It also contains many technical drawings.
 
@@ -75,7 +75,7 @@ Notes: If longDescriptions are provided in audio but not in text, then the book 
 Notes: The difference from 3.A is that long descriptions are accessible for text-only readers. This is expressed by `accessModeSufficient = {textual}`.
 
 
-## 4. "A history of French cinema" - book/magazine with video content
+## 4. "A history of French cinema" - Book/magazine with video content
 
 A book or magazine about famous French movies of the last century. The book features many video excerpts of movies.
 
@@ -89,7 +89,7 @@ A book or magazine about famous French movies of the last century. The book feat
 
 Notes: Assuming no audio descriptions or captions. But if listening to clips (and text) is sufficient then `accessModeSufficient = {auditory}` is true. If the clips are not comprehensible without audio description, then `{auditory}` is not sufficient. There are two kinds of audio here: the media overlay and the audio in the clips, both of which are considered primary content. We don't have a good way to express that except in `accessModeSufficient`.
 
-## 5. "An interview with John Doe" - a newspaper interview with audio excerpts
+## 5. "An interview with John Doe" - A newspaper interview with audio excerpts
 
 An article published in a newspaper about famous writer John Doe, featuring audio excerpts of the recorded interview.
 
@@ -103,7 +103,7 @@ An article published in a newspaper about famous writer John Doe, featuring audi
 
 Notes: Assuming the article conveys the information in the recorded excerpts. If the audio excerpts contain significant new material, then `accessModeSufficient = {textual}` is not true. There are two types of `auditory` material included: the interview excerpts and the `mediaOverlay`. We cannot distinguish them without `accessModeSufficient`.
 
-## 6. An Audio-only publication with skippable structures
+## 6. An audio-only publication with skippable structures
 * **Case 6.A** - audio-only media overlays (full audio sync'd with partial text) for main content, while skippable elements like footnotes, sidebars, endnotes etc. are in text form
 
 `accessMode = {auditory, textual}`  
@@ -113,7 +113,7 @@ Notes: Assuming the article conveys the information in the recorded excerpts. If
 
 Notes:  In this case we do not have `accessModeSufficient = {textual}` because the text content is partial; the main content is in the form of audio.
 
-## 7. A Graphic Novel
+## 7. A graphic novel
 * **Case 7.A** - a graphic novel where both graphics and text are integral to the content and neither is sufficient alone
 
 `accessMode = {textual, visual}`  
