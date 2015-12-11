@@ -8,6 +8,8 @@
 
 Used with (or separate from) the `accessMode` metadata property, `accessModeSufficient` takes into account both what access modes are present, and what accessibility features are present, to convey the list of all possible ways to access a resource. 
 
+Both properties are repeatable; `accessMode` generally doesn't need more than one instance, while `accessModeSufficient` often does. The order of the properties and the order of the terms within a property are not meaningful.
+
 Use cases are presented to elaborate on this functionality.
 
 ## 1. "Moby Dick" – Novel 
@@ -74,11 +76,11 @@ A book or magazine about famous French movies of the last century. The book feat
 * **Case 4.A** - audio media overlays for the textual content, not for the video
 
 `accessMode = {auditory, textual, visual}`  
-`accessModeSufficient = {auditory, textual, visual}`  
-`accessModeSufficient = {auditory, visual}`  
-`accessModeSufficient = {auditory}`  
+`accessModeSufficient = {auditory, textual, visual}` [entire book can be read using a combination of reading text and listening to audio while looking at the visuals]  
+`accessModeSufficient = {auditory, visual}` [entire book can be listened to while looking at visuals]  
+`accessModeSufficient = {auditory}` [entire book can be listened to]  
 
-Notes: Assuming no audio descriptions or captions. But if listening to clips (and text) is sufficient then `accessModeSufficient = {auditory}` is true. If the clips are not comprehensible without audio description, then `{auditory}` is not sufficient. There are two kinds of audio here: the media overlay, which may be an access feature that we don't have a name for, and the audio in the clips, which is primary content. We don't have a good way to express that except in `accessModeSufficient`.
+Notes: Assuming no audio descriptions or captions. But if listening to clips (and text) is sufficient then `accessModeSufficient = {auditory}` is true. If the clips are not comprehensible without audio description, then `{auditory}` is not sufficient. There are two kinds of audio here: the media overlay and the audio in the clips, both of which are considered primary content. We don't have a good way to express that except in `accessModeSufficient`.
 
 ## 5. "An interview of John Doe" - a newspaper interview with audio excerpts
 
@@ -87,23 +89,23 @@ An article published in a newspaper about famous writer John Doe, featuring audi
 * **Case 5.A** - audio media overlays for the textual content
 
 `accessMode = {auditory, textual}`  
-`accessModeSufficient = {auditory}`  
-`accessModeSufficient = {auditory, textual}`  
-`accessModeSufficient = {textual}`  
+`accessModeSufficient = {auditory}` [entire book can be listened to]  
+`accessModeSufficient = {auditory, textual}` [entire book can be read using a combination of reading text and listening to audio]   
+`accessModeSufficient = {textual}` [entire book can be read using only text]  
 
 Notes: Assuming the article conveys the information in the recorded excerpts. If the audio excerpts contain significant new material, then `accessModeSufficient = {textual}` is not true.
 
 ## 6. "An Audio-only publication with skippable structures
-* **Case 6.A** - audio-only media overlays (full audio sync with partial text) for main content, while skippable elements like footnotes, sidebars, rearnotes etc. are in text form
+* **Case 6.A** - audio-only media overlays (full audio sync'd with partial text) for main content, while skippable elements like footnotes, sidebars, rearnotes etc. are in text form
 
 `accessMode = {auditory, textual}`  
-`accessModeSufficient = {auditory}`  
-`accessModeSufficient = {auditory, textual}`  
-`accessModeSufficient = {textual}`  
+`accessModeSufficient = {auditory}` [entire book can be listened to]  
+`accessModeSufficient = {auditory, textual}` [entire book can be read using a combination of reading text and listening to audio]  
+`accessModeSufficient = {textual}` [entire book can be read using only text]  
 
 
 ## 7. "Graphic Novel"
 * **Case 7.A** - a graphic novel where both graphics and text are integral to the content and neither is sufficient alone
 
 `accessMode = {textual, visual}`  
-`accessModeSufficient = {textual, visual}`  
+`accessModeSufficient = {textual, visual}` [entire book can be read using text and looking at visuals]  
