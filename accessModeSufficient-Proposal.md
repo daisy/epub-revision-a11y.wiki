@@ -8,7 +8,7 @@
 
 **Proposal:** Add a new metadata term to the property `accessibilityFeature` called `mediaOverlay`  
 **Proposed to:** Schema.org and IMS Global Learning Consortium   
-**Definition:** Needed.
+**Definition:** Pre-recorded audio narration synchronized to a text.
 
 Used with (or separate from) the `accessMode` metadata property, `accessModeSufficient` takes into account both what access modes are present, and what accessibility features are present, to convey the list of all possible ways to access a resource. 
 
