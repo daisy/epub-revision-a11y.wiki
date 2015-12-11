@@ -6,6 +6,10 @@
 **Proposed to:** Schema.org  
 **Definition:** The human sensory perceptual system or cognitive faculty through which a person may process or perceive information.
 
+**Proposal:** Add a new metadata term to the property `accessibilityFeature` called `mediaOverlay`  
+**Proposed to:** Schema.org and IMS Global Learning Consortium   
+**Definition:** Needed.
+
 Used with (or separate from) the `accessMode` metadata property, `accessModeSufficient` takes into account both what access modes are present, and what accessibility features are present, to convey the list of all possible ways to access a resource. 
 
 Both properties are repeatable; `accessMode` generally doesn't need more than one instance, while `accessModeSufficient` often does. The order of the properties and the order of the terms within a property are not meaningful.
@@ -19,6 +23,7 @@ A publication of prose narrative, with no illustration. After the main content, 
 * **Case 1.A** - audio media overlays for the main content but not for the back-of-the-book list of novels.
 
 `accessMode = {textual, auditory}`  
+`accessibilityFeature = {mediaOverlay}`  
 `accessModeSufficient = {textual}`  [entire book can be read using only text]  
 `accessModeSufficient = {auditory}` [entire book can be listened to]  
 `accessModeSufficient = {auditory, textual}` [entire book can be read using a combination of reading text and listening to audio]
@@ -32,6 +37,7 @@ A short story for children, with complementary illustrations.
 * **Case 2.A** - audio media overlays for the text of the story, but no description of illustrations.
 
 `accessMode = {textual, auditory, visual}`  
+`accessibilityFeature = {mediaOverlay}`  
 `accessModeSufficient = {textual}` [entire book can be read using only text]  
 `accessModeSufficient = {textual, visual}` [entire book can be read using text and looking at visuals]  
 `accessModeSufficient = {auditory}` [entire book can be listened to]  
@@ -48,7 +54,7 @@ A text-book for high school students. It contains several aside boxes with e.g. 
 * **Case 3.A** - audio media overlays for the main content, for side boxes, and for long descriptions of technical drawings.
 
 `accessMode = {auditory, textual, visual}`  
-`accessibilityFeature = {longDescription}`  
+`accessibilityFeature = {longDescription, mediaOverlay}`  
 `accessModeSufficient = {auditory}`  [entire book can be listened to]  
 `accessModeSufficient = {auditory, textual}` [entire book can be read using a combination of reading text and listening to audio]  
 `accessModeSufficient = {auditory, visual}` [entire book can be listened to while looking at visuals]  
@@ -59,7 +65,7 @@ Notes: If longDescriptions are provided in audio but not in text, then the book 
 * **Case 3.B** - audio media overlays for the main content, for side boxes, and for long descriptions of technical drawings. Long descriptions also available in text form.
 
 `accessMode = {auditory, textual, visual}`  
-`accessibilityFeature = {longDescription}`  
+`accessibilityFeature = {longDescription, mediaOverlay}`  
 `accessModeSufficient = {auditory}`  [entire book can be listened to]  
 `accessModeSufficient = {auditory, textual}` [entire book can be read using a combination of reading text and listening to audio]  
 `accessModeSufficient = {auditory, visual}` [entire book can be listened to while looking at visuals]  
@@ -76,6 +82,7 @@ A book or magazine about famous French movies of the last century. The book feat
 * **Case 4.A** - audio media overlays for the textual content, not for the video
 
 `accessMode = {auditory, textual, visual}`  
+`accessibilityFeature = {mediaOverlay}`  
 `accessModeSufficient = {auditory, textual, visual}` [entire book can be read using a combination of reading text and listening to audio while looking at the visuals]  
 `accessModeSufficient = {auditory, visual}` [entire book can be listened to while looking at visuals]  
 `accessModeSufficient = {auditory}` [entire book can be listened to]  
@@ -89,16 +96,18 @@ An article published in a newspaper about famous writer John Doe, featuring audi
 * **Case 5.A** - audio media overlays for the textual content
 
 `accessMode = {auditory, textual}`  
+`accessibilityFeature = {mediaOverlay}`  
 `accessModeSufficient = {auditory}` [entire book can be listened to]  
 `accessModeSufficient = {auditory, textual}` [entire book can be read using a combination of reading text and listening to audio]   
 `accessModeSufficient = {textual}` [entire book can be read using only text]  
 
-Notes: Assuming the article conveys the information in the recorded excerpts. If the audio excerpts contain significant new material, then `accessModeSufficient = {textual}` is not true.
+Notes: Assuming the article conveys the information in the recorded excerpts. If the audio excerpts contain significant new material, then `accessModeSufficient = {textual}` is not true. There are two types of `auditory` material included: the interview excerpts and the `mediaOverlay`. We cannot distinguish them without `accessModeSufficient`.
 
 ## 6. "An Audio-only publication with skippable structures
-* **Case 6.A** - audio-only media overlays (full audio sync'd with partial text) for main content, while skippable elements like footnotes, sidebars, rearnotes etc. are in text form
+* **Case 6.A** - audio-only media overlays (full audio sync'd with partial text) for main content, while skippable elements like footnotes, sidebars, endnotes etc. are in text form
 
 `accessMode = {auditory, textual}`  
+`accessibilityFeature = {mediaOverlay}`  
 `accessModeSufficient = {auditory}` [entire book can be listened to]  
 `accessModeSufficient = {auditory, textual}` [entire book can be read using a combination of reading text and listening to audio]  
 `accessModeSufficient = {textual}` [entire book can be read using only text]  
@@ -109,3 +118,5 @@ Notes: Assuming the article conveys the information in the recorded excerpts. If
 
 `accessMode = {textual, visual}`  
 `accessModeSufficient = {textual, visual}` [entire book can be read using text and looking at visuals]  
+
+Notes: Without an `accessibilityFeature` of some kind, this book can only be used by someone who can read printed text and can see the pictures.
