@@ -110,7 +110,7 @@ Notes: Assuming the article conveys the information in the recorded excerpts. If
 `accessibilityFeature = {mediaOverlay}`  
 `accessModeSufficient = {auditory}` [entire book can be listened to]  
 `accessModeSufficient = {auditory, textual}` [entire book can be read using a combination of reading text and listening to audio]  
-
+Notes:  In this case we do not have AccessModeSufficient={Textual} because text is partial, main content is in form of audio.
 
 ## 7. "Graphic Novel"
 * **Case 7.A** - a graphic novel where both graphics and text are integral to the content and neither is sufficient alone
