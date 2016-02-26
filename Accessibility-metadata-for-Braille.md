@@ -8,7 +8,7 @@
 
 <h2>Technical requirements</h2>
 <ol>
-<li>Metadata for search and discovery. Objective is to identify the language, grade and the Braille code (music, math etc.). Important to note that for now we are looking for the place folders, the ontology for the metadata will be populated with the time.</li>
+<li>Metadata for search and discovery. Objective is to identify the language, grade and the Braille code (music, math etc.). Important to note that for now we are looking for the place holders, the ontology for the metadata will be populated with the time.</li>
 <li>Identify the Braille rendition in a multiple rendition publication.</li>
 <li>Inline metadata to inform the user about the language, grade and Braille code for a block of Braille in publication. For example, it is possible that chunks of music Braille code is used in one or more blocks in a publication.</li>
 </ol>
