@@ -47,7 +47,7 @@
 </li>
 <li>braille/phonetic
 </li>
-<li>braille/chemestry
+<li>braille/chemistry
 </li>
 <li>braille/computer
 <ul>
