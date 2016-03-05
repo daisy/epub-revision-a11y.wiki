@@ -3,9 +3,9 @@
 Success Criteria | Comments
 ---------------- | --------
 [1.1.1 Non-text Content](https://www.w3.org/TR/UNDERSTANDING-WCAG20/text-equiv-all.html) | do we exclude extended descriptions and/or alternative text
-[1.2.1 Audio-only and Video-only (Prerecorded)](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-av-only-alt.html) | If we require 1.2.1, 1.2.2 and 1.2.3 then content has to have transcripts, captions and audio descriptions. Do we only require one for basic?
-[1.2.2 Captions (Prerecorded)](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-captions.html) | 
-[1.2.3 Audio Description or Media Alternative (Prerecorded)](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-audio-desc.html) | 
+* [1.2.1 Audio-only and Video-only (Prerecorded)](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-av-only-alt.html
+* [1.2.2 Captions (Prerecorded)](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-captions.html)
+* [1.2.3 Audio Description or Media Alternative (Prerecorded)](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-audio-desc.html) | If we require 1.2.1, 1.2.2 and 1.2.3 then content has to have transcripts, captions and audio descriptions. Do we only require one for basic?
 [1.3.1 Info and Relationships](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-programmatic.html) | Complex math content won't pass Level A. Are complex table headers with scope and headers attributes required?
 [1.3.3 Sensory Characteristics](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-understanding.html) | I'm not sure this is asking a lot, but it will affect print-first content that references sidebars by location without linking.
 [1.4.1 Use of Color](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-without-color.html) | This might catch keywords that are only identifiable by colour, but we can mark keywords with role="term" so that could be sufficient and doable.
