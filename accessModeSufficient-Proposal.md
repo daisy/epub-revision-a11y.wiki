@@ -2,7 +2,8 @@ This proposal addresses use cases in digital publishing for accessible ebooks fo
 
 **Proposal:** Add the metadata property `accessMode`, which exists in other specifications, to Schema.org  
 **Proposed to:** Schema.org  
-**Definition:** The human sensory perceptual system or cognitive faculty through which a person may process or perceive information.
+**Definition:** The human sensory perceptual system or cognitive faculty through which a person may process or perceive information. [[Add: no need for access features
+[[Add: list of terms
 
 **Proposal:** Create a new metadata property called `accessModeSufficient`  
 **Proposed to:** Schema.org and IMS Global Learning Consortium   
