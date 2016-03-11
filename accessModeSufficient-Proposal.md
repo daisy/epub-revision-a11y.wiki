@@ -9,9 +9,9 @@ This proposal addresses use cases in digital publishing for accessible ebooks fo
 **Proposed to:** Schema.org and IMS Global Learning Consortium   
 **Definition:** A list of single or combined accessModes that are sufficient to understand all the intellectual content of a resource.
 
-**Proposal:** Add a new metadata term to the property `accessibilityFeature` called `mediaOverlay`  
+**Proposal:** Add a new metadata property `accessibilitySummary` which is an open text field
 **Proposed to:** Schema.org and IMS Global Learning Consortium   
-**Definition:** Media elements such as audio or video that are synchronized to a text or to each other.
+**Definition:** which contains a human-readable summary of specific accessibility features or deficiencies, consistent with the other accessibility metadata but expressing subtleties such as "short descriptions are present but long descriptions will be needed for non-visual users" or "short descriptions are present and no long descriptions are needed."
 
 Used with (or separate from) the `accessMode` metadata property, `accessModeSufficient` takes into account both what access modes are present, and what accessibility features are present, to convey the list of all possible ways to access a resource. 
 
