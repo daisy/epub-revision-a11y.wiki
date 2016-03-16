@@ -2,12 +2,14 @@ This proposal addresses use cases in digital publishing for accessible ebooks fo
 
 **Proposal:** Add the metadata property `accessMode`, which exists in other specifications, to Schema.org  
 **Proposed to:** Schema.org  
-**Definition:** The human sensory perceptual system or cognitive faculty through which a person may process or perceive information. [[Add: no need for access features
-[[Add: list of terms
+**Definition:** The human sensory perceptual system or cognitive faculty through which a person may process or perceive information. If accessibility features for the resource are known, the access modes of those accessibility features are not included.  
+**Vocabulary:** auditory, tactile, textual, visual, colorDependent, chartOnVisual, chemOnVisual, diagramOnVisual, mathOnVisual, musicOnVisual, textOnVisual
+
 
 **Proposal:** Create a new metadata property called `accessModeSufficient`  
 **Proposed to:** Schema.org and IMS Global Learning Consortium   
-**Definition:** A list of single or combined accessModes that are sufficient to understand all the intellectual content of a resource.
+**Definition:** A list of single or combined accessModes that are sufficient to understand all the intellectual content of a resource.  
+**Vocabulary:** auditory, tactile, textual, visual, colorDependent, chartOnVisual, chemOnVisual, diagramOnVisual, mathOnVisual, musicOnVisual, textOnVisual
 
 **Proposal:** Add a new metadata property `accessibilitySummary` which is an open text field
 **Proposed to:** Schema.org and IMS Global Learning Consortium   
