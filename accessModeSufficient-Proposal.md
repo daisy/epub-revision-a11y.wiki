@@ -11,7 +11,7 @@ This proposal addresses use cases in digital publishing for accessible ebooks fo
 **Definition:** A list of single or combined accessModes that are sufficient to understand all the intellectual content of a resource.  
 **Vocabulary:** auditory, tactile, textual, visual, colorDependent, chartOnVisual, chemOnVisual, diagramOnVisual, mathOnVisual, musicOnVisual, textOnVisual
 
-**Proposal:** Add a new metadata property `accessibilitySummary` which is an open text field
+**Proposal:** Add a new metadata property `accessibilitySummary` which is an open text field  
 **Proposed to:** Schema.org and IMS Global Learning Consortium   
 **Definition:** A human-readable summary of specific accessibility features or deficiencies, consistent with the other accessibility metadata but expressing subtleties such as "short descriptions are present but long descriptions will be needed for non-visual users" or "short descriptions are present and no long descriptions are needed."
 
@@ -37,7 +37,7 @@ Notes: The list of other novels is not critical to use of the book.
 
 ## 2. "Alice in Wonderland" – Children's book with illustrations
 
-A short story for children, with complementary illustrations.
+A novel for children, with complementary illustrations.
 
 * **Case 2.A** - audio media overlays for the text of the story, but no description of illustrations.
 
@@ -49,9 +49,22 @@ A short story for children, with complementary illustrations.
 `accessModeSufficient = {auditory, visual}` [entire book can be listened to while looking at visuals]  
 `accessModeSufficient = {auditory, textual}` [entire book can be read using a combination of reading text and listening to audio]  
 `accessModeSufficient = {auditory, textual, visual}` [entire book can be read using a combination of reading text and listening to audio while looking at the visuals]  
-`accessibilitySummary` = {}
+`accessibilitySummary = {No image descriptions provided; the illustrations are not critical for most readers.}`
+  
+  
+* **Case 2.B** - audio media overlays for the text of the story, short descriptions of illustrations.
 
-Notes: The illustrations are not critical to using this book.
+`accessMode = {textual, auditory, visual}`  
+`accessibilityFeature = {alternativeText, synchronizedAudioText}`  
+`accessModeSufficient = {textual}` [entire book can be read using only text]  
+`accessModeSufficient = {textual, visual}` [entire book can be read using text and looking at visuals]  
+`accessModeSufficient = {auditory}` [entire book can be listened to]  
+`accessModeSufficient = {auditory, visual}` [entire book can be listened to while looking at visuals]  
+`accessModeSufficient = {auditory, textual}` [entire book can be read using a combination of reading text and listening to audio]  
+`accessModeSufficient = {auditory, textual, visual}` [entire book can be read using a combination of reading text and listening to audio while looking at the visuals]  
+`accessibilitySummary = {Short descriptions are provided; long descriptions of the images are not needed for most readers.}`
+
+
 
 ## 3. "Physics book" - A textbook with many asides and technical drawings
 
