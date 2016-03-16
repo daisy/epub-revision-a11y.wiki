@@ -49,6 +49,7 @@ A short story for children, with complementary illustrations.
 `accessModeSufficient = {auditory, visual}` [entire book can be listened to while looking at visuals]  
 `accessModeSufficient = {auditory, textual}` [entire book can be read using a combination of reading text and listening to audio]  
 `accessModeSufficient = {auditory, textual, visual}` [entire book can be read using a combination of reading text and listening to audio while looking at the visuals]  
+`accessibilitySummary` = {}
 
 Notes: The illustrations are not critical to using this book.
 
