@@ -19,7 +19,7 @@ Used with (or separate from) the `accessMode` metadata property, `accessModeSuff
 
 Both properties are repeatable; `accessMode` generally doesn't need more than one instance, while `accessModeSufficient` often does. The order of the properties and the order of the terms within a property are not meaningful.
 
-Use cases are presented to elaborate on this functionality. For each use case, each instance of `accessModeSufficient` is followed by a plain text description of what that line signifies.
+Use cases are presented to elaborate on this functionality. For each use case, each instance of `accessModeSufficient` is followed by a plain text description of what that line signifies in [square brackets].
 
 ## 1. "Moby Dick" – Novel 
 
@@ -78,8 +78,9 @@ A text-book for high school students. It contains several aside boxes with e.g. 
 `accessModeSufficient = {auditory, textual}` [entire book can be read using a combination of reading text and listening to audio]  
 `accessModeSufficient = {auditory, visual}` [entire book can be listened to while looking at visuals]  
 `accessModeSufficient = {textual, visual}` [entire book can be read using text and looking at visuals]  
+`accessibilitySummary = {Long descriptions of the images are provided in audio but not in text.}`
 
-Notes: If longDescriptions are provided in audio but not in text, then the book is not accessible for text-only readers. There is no good way to express that except in accessModeSufficient. Note that `accessModeSufficient = {textual}` is not one of the accessModeSufficient values.
+Notes: If longDescriptions are provided in audio but not in text, then the book is not accessible for text-only readers. There is no good way to express that in structured metadata except in accessModeSufficient. Note that `accessModeSufficient = {textual}` is not one of the accessModeSufficient values. It can also be conveyed in a human-readable note in accessibilitySummary.
 
 * **Case 3.B** - audio media overlays for the main content, for side boxes, and for long descriptions of technical drawings. Long descriptions also available in text form.
 
@@ -90,6 +91,7 @@ Notes: If longDescriptions are provided in audio but not in text, then the book 
 `accessModeSufficient = {auditory, visual}` [entire book can be listened to while looking at visuals]  
 `accessModeSufficient = {textual}` [entire book can be read using only text]  
 `accessModeSufficient = {textual, visual}` [entire book can be read using text and looking at visuals]  
+`accessibilitySummary = {Long descriptions of the images are provided in both audio and text.}`
 
 Notes: The difference from 3.A is that long descriptions are accessible for text-only readers. This is expressed by `accessModeSufficient = {textual}`.
 
