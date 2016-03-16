@@ -26,7 +26,7 @@ A publication of prose narrative, with no illustration. After the main content, 
 * **Case 1.A** - audio media overlays for the main content but not for the back-of-the-book list of novels.
 
 `accessMode = {textual, auditory}`  
-`accessibilityFeature = {mediaOverlay}`  
+`accessibilityFeature = {synchronizedAudioText}`  
 `accessModeSufficient = {textual}`  [entire book can be read using only text]  
 `accessModeSufficient = {auditory}` [entire book can be listened to]  
 `accessModeSufficient = {auditory, textual}` [entire book can be read using a combination of reading text and listening to audio]
@@ -40,7 +40,7 @@ A short story for children, with complementary illustrations.
 * **Case 2.A** - audio media overlays for the text of the story, but no description of illustrations.
 
 `accessMode = {textual, auditory, visual}`  
-`accessibilityFeature = {mediaOverlay}`  
+`accessibilityFeature = {synchronizedAudioText}`  
 `accessModeSufficient = {textual}` [entire book can be read using only text]  
 `accessModeSufficient = {textual, visual}` [entire book can be read using text and looking at visuals]  
 `accessModeSufficient = {auditory}` [entire book can be listened to]  
@@ -57,7 +57,7 @@ A text-book for high school students. It contains several aside boxes with e.g. 
 * **Case 3.A** - audio media overlays for the main content, for side boxes, and for long descriptions of technical drawings.
 
 `accessMode = {auditory, textual, visual}`  
-`accessibilityFeature = {longDescription, mediaOverlay}`  
+`accessibilityFeature = {longDescription, synchronizedAudioText}`  
 `accessModeSufficient = {auditory}`  [entire book can be listened to]  
 `accessModeSufficient = {auditory, textual}` [entire book can be read using a combination of reading text and listening to audio]  
 `accessModeSufficient = {auditory, visual}` [entire book can be listened to while looking at visuals]  
@@ -68,7 +68,7 @@ Notes: If longDescriptions are provided in audio but not in text, then the book 
 * **Case 3.B** - audio media overlays for the main content, for side boxes, and for long descriptions of technical drawings. Long descriptions also available in text form.
 
 `accessMode = {auditory, textual, visual}`  
-`accessibilityFeature = {longDescription, mediaOverlay}`  
+`accessibilityFeature = {longDescription, synchronizedAudioText}`  
 `accessModeSufficient = {auditory}`  [entire book can be listened to]  
 `accessModeSufficient = {auditory, textual}` [entire book can be read using a combination of reading text and listening to audio]  
 `accessModeSufficient = {auditory, visual}` [entire book can be listened to while looking at visuals]  
@@ -85,7 +85,7 @@ A book or magazine about famous French movies of the last century. The book feat
 * **Case 4.A** - audio media overlays for the textual content, not for the video
 
 `accessMode = {auditory, textual, visual}`  
-`accessibilityFeature = {mediaOverlay}`  
+`accessibilityFeature = {synchronizedAudioText}`  
 `accessModeSufficient = {auditory, textual, visual}` [entire book can be read using a combination of reading text and listening to audio while looking at the visuals]  
 `accessModeSufficient = {auditory, visual}` [entire book can be listened to while looking at visuals]  
 `accessModeSufficient = {auditory}` [entire book can be listened to]  
@@ -99,18 +99,18 @@ An article published in a newspaper about famous writer John Doe, featuring audi
 * **Case 5.A** - audio media overlays for the textual content
 
 `accessMode = {auditory, textual}`  
-`accessibilityFeature = {mediaOverlay}`  
+`accessibilityFeature = {synchronizedAudioText}`  
 `accessModeSufficient = {auditory}` [entire book can be listened to]  
 `accessModeSufficient = {auditory, textual}` [entire book can be read using a combination of reading text and listening to audio]   
 `accessModeSufficient = {textual}` [entire book can be read using only text]  
 
-Notes: Assuming the article conveys the information in the recorded excerpts. If the audio excerpts contain significant new material, then `accessModeSufficient = {textual}` is not true. There are two types of `auditory` material included: the interview excerpts and the `mediaOverlay`. We cannot distinguish them without `accessModeSufficient`.
+Notes: Assuming the article conveys the information in the recorded excerpts. If the audio excerpts contain significant new material, then `accessModeSufficient = {textual}` is not true. There are two types of `auditory` material included: the interview excerpts and the `synchronizedAudioText`. We cannot distinguish them without `accessModeSufficient`.
 
 ## 6. An audio-only publication with skippable structures
 * **Case 6.A** - audio-only media overlays (full audio sync'd with partial text) for main content, while skippable elements like footnotes, sidebars, endnotes etc. are in text form
 
 `accessMode = {auditory, textual}`  
-`accessibilityFeature = {mediaOverlay}`  
+`accessibilityFeature = {synchronizedAudioText}`  
 `accessModeSufficient = {auditory}` [entire book can be listened to]  
 `accessModeSufficient = {auditory, textual}` [entire book can be read using a combination of reading text and listening to audio]  
 
