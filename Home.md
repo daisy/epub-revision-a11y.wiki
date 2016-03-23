@@ -1,1 +1,1 @@
-Welcome to the epub-revision-a11y wiki!
+See Pages to the right for a list of relevant wiki pages.
