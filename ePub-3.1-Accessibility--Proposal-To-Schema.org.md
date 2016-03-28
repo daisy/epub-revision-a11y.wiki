@@ -9,7 +9,7 @@ This proposal addresses use cases in digital publishing for accessible ebooks fo
 **Proposal:** Create a new metadata property called `accessModeSufficient`  
 **Proposed to:** Schema.org and IMS Global Learning Consortium   
 **Definition:** A list of single or combined accessModes that are sufficient to understand all the intellectual content of a resource.  
-**Vocabulary:** auditory, tactile, textual, visual, colorDependent, chartOnVisual, chemOnVisual, diagramOnVisual, mathOnVisual, musicOnVisual, textOnVisual
+**Vocabulary:** auditory, tactile, textual, visual   
 
 **Proposal:** Add a new metadata property `accessibilitySummary` which is an open text field  
 **Proposed to:** Schema.org and IMS Global Learning Consortium   
@@ -33,7 +33,16 @@ A publication of prose narrative, with no illustration. After the main content, 
 `accessModeSufficient = {auditory}` [entire book can be listened to]  
 `accessModeSufficient = {auditory, textual}` [entire book can be read using a combination of reading text and listening to audio]
 
-Notes: The list of other novels is not critical to use of the book.
+Notes: The list of other novels is not critical to use of the book; this is a decision that must be made by the metadata author. The notation that `accessModeSufficient = {auditory, textual}` is supported by the metadata that says `accessibilityFeature = {synchronizedAudioText}` because that implies that the audio and text can be used together.  
+  
+* **Case 1.B** - audio and text are both provided for the main content but not synchronized; only text is available for the back-of-the-book list of novels.
+
+`accessMode = {textual, auditory}`  
+`accessModeSufficient = {textual}`  [entire book can be read using only text]  
+`accessModeSufficient = {auditory}` [entire book can be listened to]  
+
+
+Notes: The list of other novels is not critical to use of the book; this is a decision that must be made by the metadata author. There is no notation that `accessModeSufficient = {auditory, textual}` because there is no information to suggest that the audio and text can be used together.  
 
 ## 2. "Alice in Wonderland" – Children's book with illustrations
 
