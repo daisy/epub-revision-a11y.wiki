@@ -140,6 +140,7 @@ Notes: Assuming the article conveys the information in the recorded excerpts. If
 `accessibilityFeature = {synchronizedAudioText}`  
 `accessModeSufficient = {auditory}` [entire book can be listened to]  
 `accessModeSufficient = {auditory, textual}` [entire book can be read using a combination of reading text and listening to audio]  
+`accessibilitySummary = {Main content is audio only. Skippable elements like footnotes, sidebars, endnotes etc. are in text form only.}`  
 
 Notes:  In this case we do not have `accessModeSufficient = {textual}` because the text content is partial; the main content is in the form of audio.
 
@@ -148,5 +149,6 @@ Notes:  In this case we do not have `accessModeSufficient = {textual}` because t
 
 `accessMode = {textual, visual}`  
 `accessModeSufficient = {textual, visual}` [entire book can be read using text and looking at visuals]  
+`accessibilitySummary = {Visual elements are not described.}` 
 
 Notes: Without an `accessibilityFeature` of some kind, this book can only be used by someone who can read printed text and can see the pictures.
