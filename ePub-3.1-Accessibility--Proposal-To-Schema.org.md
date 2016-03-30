@@ -42,7 +42,15 @@ Notes: The list of other novels is not critical to use of the book; this is a de
 `accessModeSufficient = {auditory}` [entire book can be listened to]  
 
 
-Notes: The list of other novels is not critical to use of the book; this is a decision that must be made by the metadata author. There is no notation that `accessModeSufficient = {auditory, textual}` because there is no information to suggest that the audio and text can be used together.  
+Notes: The list of other novels is not critical to use of the book; this is a decision that must be made by the metadata author. There is no notation that `accessModeSufficient = {auditory, textual}` because there is no information to suggest that the audio and text can be used together.   
+
+* **Case 1.C** - The first 3 chapters are available in audio only; the remainder of the book is available in text only.
+
+`accessMode = {textual, auditory}`  
+`accessModeSufficient = {auditory, textual}` [entire book can be read using a combination of reading text and listening to audio]   
+`accessibilitySummary = {The first 3 chapters are available in audio only; the remainder of the book is available in text only.}`  
+
+Notes: Because different parts of the book are available in different media, `accessModeSufficient = {auditory, textual}` indicates the only way this book can be fully used is by using both audio and text, although for different portions of the book. This kind of case can arise when a university adapts part of a book to meet a particular student's needs, but only adapts the chapters assigned for a particular course. The `accessibiltySummary` is critical here.
 
 ## 2. "Alice in Wonderland" – Children's book with illustrations
 
