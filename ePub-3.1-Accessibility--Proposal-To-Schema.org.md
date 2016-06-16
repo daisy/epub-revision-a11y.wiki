@@ -1,16 +1,19 @@
 This proposal addresses use cases in digital publishing for accessible ebooks for which current metadata is not sufficient. These use cases require distinguishing between an ebook which has the complete text and audio of the work, one with the complete text and partial audio, and one with the complete audio and partial text. Additional permutations of this sort arise as multimedia in ebooks is factored in, requiring an access mode-based solution rather than a vocabulary of types of books.
 
+<a name="accessMode"></a>
 **Proposal:** Add the metadata property `accessMode`, which exists in other specifications, to Schema.org  
 **Proposed to:** Schema.org  
 **Definition:** The human sensory perceptual system or cognitive faculty through which a person may process or perceive information. If accessibility features for the resource are known, the access modes of those accessibility features are **not** included.  
 **Vocabulary:** auditory, tactile, textual, visual, colorDependent, chartOnVisual, chemOnVisual, diagramOnVisual, mathOnVisual, musicOnVisual, textOnVisual
 
 
+<a name="accessModeSufficient"></a>
 **Proposal:** Create a new metadata property called `accessModeSufficient`  
 **Proposed to:** Schema.org and IMS Global Learning Consortium   
 **Definition:** A list of single or combined accessModes that are sufficient to understand all the intellectual content of a resource.  
 **Vocabulary:** auditory, tactile, textual, visual   
 
+<a name="accessibilitySummary"></a>
 **Proposal:** Add a new metadata property `accessibilitySummary` which is an open text field  
 **Proposed to:** Schema.org and IMS Global Learning Consortium   
 **Definition:** A human-readable summary of specific accessibility features or deficiencies, consistent with the other accessibility metadata but expressing subtleties such as "short descriptions are present but long descriptions will be needed for non-visual users" or "short descriptions are present and no long descriptions are needed."
