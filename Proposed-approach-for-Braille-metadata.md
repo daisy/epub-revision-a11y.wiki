@@ -38,28 +38,28 @@ Each Braille Standard Identifier uniquely designates a braille code or formattin
 
 *Example 1:* Literary text in British Braille, grade II.
 
-`braille/british-2`
+`accessibilityFeature=braille/british-2`
 
 *Example 2:* North American mathematics textbook with Nemeth code. We here suppose that the registry contains two entries for English Braille, American Edition - one for Grade I and another for Grade II. We also assume that the Code of Braille Textbook Formats is followed in the braille transcription of the publication.
 
-`braille/ebae-2/nemeth/textbook-format`
+`accessibilityFeature=braille/ebae-2/nemeth/textbook-format`
 
 *Example 3:* contracted French braille text that follows the Abrege Orthographique Francais Etendu.
 
-`braille/aoe`
+`accessibilityFeature=braille/aoe`
 
 *Example 4*: A document written in Unified English Braille (UEB). It may, but need not contain mathematical notation. (UEB is a code that can represent both English text and mathematical notation as well as the ASCII characters used in computer programming.)
 
-`braille/ueb`
+`accessibilityFeature=braille/ueb`
 
 *Example 5:* a document transcribed in Unified English Braille, but with much of its mathematical content written in nemeth code.
 
-`braille/ueb/nemeth`
+`accessibilityFeature=braille/ueb/nemeth`
 
 *Example 6:* a musical score that includes English text transcribed according to English Braille, American Edition, Grade I.
 
-`braille/ebae-1/music`
+`accessibilityFeature=braille/ebae-1/music`
 
 *Example 7:* a braille document which is not known to conform to any code or formatting standard listed in the registry.
 
-`braille`
+`accessibilityFeature=braille`
