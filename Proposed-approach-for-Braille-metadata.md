@@ -36,30 +36,38 @@ Each Braille Standard Identifier uniquely designates a braille code or formattin
 # Examples of Braille Metadata
 *Note*: throughout this document, examples of Braille Standard Identifiers are provided for illustrative purposes only. The full list of Braille Standard Identifiers is maintained in the registry, as described above.
 
-*Example 1:* Literary text in British Braille, grade II.
-
-`accessibilityFeature=braille/british-2`
-
-*Example 2:* North American mathematics textbook with Nemeth code. We here suppose that the registry contains two entries for English Braille, American Edition - one for Grade I and another for Grade II. We also assume that the Code of Braille Textbook Formats is followed in the braille transcription of the publication.
-
-`accessibilityFeature=braille/ebae-2/nemeth/textbook-format`
-
-*Example 3:* contracted French braille text that follows the Abrege Orthographique Francais Etendu.
-
-`accessibilityFeature=braille/aoe`
-
-*Example 4*: A document written in Unified English Braille (UEB). It may, but need not contain mathematical notation. (UEB is a code that can represent both English text and mathematical notation as well as the ASCII characters used in computer programming.)
-
-`accessibilityFeature=braille/ueb`
-
-*Example 5:* a document transcribed in Unified English Braille, but with much of its mathematical content written in nemeth code.
-
-`accessibilityFeature=braille/ueb/nemeth`
-
-*Example 6:* a musical score that includes English text transcribed according to English Braille, American Edition, Grade I.
-
-`accessibilityFeature=braille/ebae-1/music`
-
-*Example 7:* a braille document which is not known to conform to any code or formatting standard listed in the registry.
-
-`accessibilityFeature=braille`
+ *Example 1:* Literary text in British Braille, grade II.
++## Example 1: Literary text in British Braille, grade II.
+ 
+ `accessibilityFeature=braille/british-2`
+ 
+-*Example 2:* North American mathematics textbook with Nemeth code. We here suppose that the registry contains two entries for English Braille, American Edition - one for Grade I and another for Grade II. We also assume that the Code of Braille Textbook Formats is followed in the braille transcription of the publication.
++## Example 2: North American mathematics textbook with Nemeth code. We here suppose that the registry contains two entries for English Braille, American Edition - one for Grade I and another for Grade II. We also assume that *Braille Formats: Principles of Print-toBraille Transcription* (2011) is followed in the braille transcription of the publication.
+ 
+-`accessibilityFeature=braille/ebae-2/nemeth/textbook-format`
++`accessibilityFeature=braille/ebae-2/nemeth/braille-formats-2011`
+ 
+-*Example 3:* contracted French braille text that follows the Abrege Orthographique Francais Etendu.
++## Example 3: contracted French braille text that follows the Abrege Orthographique Francais Etendu.
+ 
+ `accessibilityFeature=braille/aoe`
+ 
+-*Example 4*: A document written in Unified English Braille (UEB). It may, but need not contain mathematical notation. (UEB is a code that can represent both English text and mathematical notation as well as the ASCII characters used in computer programming.)
++## Example 4: A document written in Unified English Braille (UEB). It may, but need not contain mathematical notation. (UEB is a code that can represent both English text and mathematical notation as well as the ASCII characters used in computer programming.)
+ 
+ `accessibilityFeature=braille/ueb`
+ 
+-*Example 5:* a document transcribed in Unified English Braille, but with much of its mathematical content written in nemeth code.
++## Example 5: a document transcribed in Unified English Braille, but with much of its mathematical content written in nemeth code.
+ 
+ `accessibilityFeature=braille/ueb/nemeth`
+ 
+-*Example 6:* a musical score that includes English text transcribed according to English Braille, American Edition, Grade I.
++## Example 6: a musical score that includes English text transcribed according to English Braille, American Edition, Grade I.
+ 
+ `accessibilityFeature=braille/ebae-1/music`
+ 
+-*Example 7:* a braille document which is not known to conform to any code or formatting standard listed in the registry.
++## Example 7: a braille document which is not known to conform to any code or formatting standard listed in the registry.
+ 
+ `accessibilityFeature=braille`
