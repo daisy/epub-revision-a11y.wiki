@@ -40,7 +40,7 @@ Each Braille Standard Identifier uniquely designates a braille code or formattin
  
  `accessibilityFeature=braille/british-2`
  
- ## Example 2: North American mathematics textbook with Nemeth code. We here suppose that the registry contains two entries for English Braille, American Edition - one for Grade I and another for Grade II. We also assume that *Braille Formats: Principles of Print-toBraille Transcription* (2011) is followed in the braille transcription of the publication.
+## Example 2: North American mathematics textbook with Nemeth code. We here suppose that the registry contains two entries for English Braille, American Edition - one for Grade I and another for Grade II. We also assume that *Braille Formats: Principles of Print-toBraille Transcription* (2011) is followed in the braille transcription of the publication.
  
 `accessibilityFeature=braille/ebae-2/nemeth/braille-formats-2011`
  
