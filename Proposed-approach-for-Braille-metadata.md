@@ -49,7 +49,7 @@ Each Braille Standard Identifier uniquely designates a braille code or formattin
  `accessibilityFeature=braille/aoe`
 
 
-+## Example 4: A document written in Unified English Braille (UEB). It may, but need not contain mathematical notation. (UEB is a code that can represent both English text and mathematical notation as well as the ASCII characters used in computer programming.)
+## Example 4: A document written in Unified English Braille (UEB). It may, but need not contain mathematical notation. (UEB is a code that can represent both English text and mathematical notation as well as the ASCII characters used in computer programming.)
  
  `accessibilityFeature=braille/ueb`
  
