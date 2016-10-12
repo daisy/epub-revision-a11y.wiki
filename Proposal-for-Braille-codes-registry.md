@@ -17,7 +17,6 @@ Each entry in the registry comprises the following fields, in the given order.
 | aoe            | Abrege Othographique Etendu    |              | contracted French                |
 | british-1      | British Braille          | Grade I      |                 |
 | british-2      | British Braille          | Grade II      |                 |
-|----------------|--------------------------|--------------|-----------------|
 
 # References
 [Full citations to be added as necessary.]
