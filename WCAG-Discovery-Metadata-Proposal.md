@@ -20,23 +20,31 @@ Add the following example of a claim enhanced with schema.org metadata:
 
 ```
 <div typeof="schema:WebPage" about="#" prefix="schema: https://schema.org">
-    <p property="schema:accessibilitySummary">On 23 March 2009, all content available on the server at 
-       <a href="http://www.wondercall.example.com">http://www.wondercall.example.com</a> conforms to Web 
-       Content Accessibility Guidelines 2.0 at <a 
-         href="http://www.w3.org/TR/2008/REC-WCAG20-20081211/">http://www.w3.org/TR/2008/REC-WCAG20-20081211/</a>.
+    <p property="schema:accessibilitySummary">On 23 March 2009, all content available on
+       the server at <a 
+         href="http://www.wondercall.example.com">http://www.wondercall.example.com</a>
+       conforms to Web Content Accessibility Guidelines 2.0 at <a 
+         href="http://www.w3.org/TR/2008/REC-WCAG20-20081211/"
+         >http://www.w3.org/TR/2008/REC-WCAG20-20081211/</a>.
        Single-A conformance.</p>
     <ul>
-        <li>The technology that this content "<strong>relies upon/strong>" is: HTML 4.01.<li>
-        <li>The technologies that this content "<strong>uses but does not rely upon</strong>" are: CSS2, and gif.</li>
-        <li>This content was tested using the following user agents and assistive technologies: Firefox 1.5 on Windows 
-            Vista with Screenreader X 4.0, Firefox 1.5 on Windows XP SP 2 with Screenreader X 3.5, IE 6.0 on Windows 
-            2000 SP4 with Screenreader Y 5.0, IE 6.0 on Windows 2000 SP4 with Screenreader Z 2.0, and Firefox 1.5 on 
-            Windows XP SP2 with Screenreader X 4.0, Safari 2.0 with OS X 10.4.</li>
+        <li>The technology that this content "<strong>relies upon/strong>" is: 
+            HTML 4.01.<li>
+        <li>The technologies that this content "<strong>uses but does not rely 
+            upon</strong>" are: CSS2, and gif.</li>
+        <li>This content was tested using the following user agents and assistive 
+            technologies: Firefox 1.5 on Windows Vista with Screenreader X 4.0, 
+            Firefox 1.5 on Windows XP SP 2 with Screenreader X 3.5, IE 6.0 on Windows 
+            2000 SP4 with Screenreader Y 5.0, IE 6.0 on Windows 2000 SP4 with
+            Screenreader Z 2.0, and Firefox 1.5 on Windows XP SP2 with Screenreader
+            X 4.0, Safari 2.0 with OS X 10.4.</li>
     </ul>
-    <p>This page includes both <span property="schema:accessMode">visual</span> and <span 
-         property="schema:accessMode">textual</span> content. As both <span property="schema:accessibilityFeature" 
-         content="alternativeText">alternative text</span> and <span property="accessibilityFeature" 
-         content="longDescription">extended descriptions</span> are included for all image content, the page is 
+    <p>This page includes both <span property="schema:accessMode">visual</span> 
+       and <span property="schema:accessMode">textual</span> content. As both
+       <span property="schema:accessibilityFeature"
+         content="alternativeText">alternative text</span> and <span 
+         property="accessibilityFeature" content="longDescription">extended 
+         descriptions</span> are included for all image content, the page is 
        sufficient for reading in purely textual form.</p>
 </div>
 ```
