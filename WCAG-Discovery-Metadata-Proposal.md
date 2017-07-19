@@ -10,15 +10,36 @@ The following new bullet will be added to the list of optional reporting require
 
 ## 2. Explain discovery metadata in understanding document
 
-Update the [Understanding Conformance Requirements section](https://www.w3.org/TR/UNDERSTANDING-WCAG20/conformance.html#uc-conformance-requirements-head) as follows:
+Add the following new second paragraph to [Use of metadata to report conformance claims](https://www.w3.org/TR/UNDERSTANDING-WCAG20/conformance.html#uc-meta-claims-head):
 
 <blockquote>
-The most useful way of attaching conformance claims to content would be to do so in standard machine readable form. When this practice is widespread, search tools or special user agents will be able to make use of this information to find and provide content that is more accessible or so the user agents can adjust to the content. There are a number of metadata based options under development for making claims, and authors and tool developers are encouraged to support them.
-
-In addition, metadata can be used to report conformance to individual Success Criteria once Level A conformance has been achieved.
-
-There are also programmatic reporting formats such as Evaluation and Report Language (EARL) that are being developed that could provide machine readable formats for detailed conformance information. As the reporting formats are formalized and support for them develops, they will be documented here.
+Schema.org provides one such option for including discovery metadata within a Web page. A set of descriptive accessibility properties is available under the CreativeWork type which, among other uses, provides the ability to include a summary of the overall accessibility of the page (e.g., the WCAG conformance claim), describe the accessible features of the content (e.g., availability of alternative text, extended descriptions and captions), and alert users to potential hazards (e.g., flashing). This information can be embedded in the page using any of RDFa, JSON and microdata. More information about these properties and their expected values is also available on the Web Schemas wiki.
 </blockquote>
+
+Add the following example of a claim enhanced with schema.org metadata:
+
+```
+<div typeof="schema:WebPage" about="#" prefix="schema: https://schema.org">
+    <p property="schema:accessibilitySummary">On 23 March 2009, all content available on the server at 
+       <a href="http://www.wondercall.example.com">http://www.wondercall.example.com</a> conforms to Web 
+       Content Accessibility Guidelines 2.0 at <a 
+         href="http://www.w3.org/TR/2008/REC-WCAG20-20081211/">http://www.w3.org/TR/2008/REC-WCAG20-20081211/</a>.
+       Single-A conformance.</p>
+    <ul>
+        <li>The technology that this content "<strong>relies upon/strong>" is: HTML 4.01.<li>
+        <li>The technologies that this content "<strong>uses but does not rely upon</strong>" are: CSS2, and gif.</li>
+        <li>This content was tested using the following user agents and assistive technologies: Firefox 1.5 on Windows 
+            Vista with Screenreader X 4.0, Firefox 1.5 on Windows XP SP 2 with Screenreader X 3.5, IE 6.0 on Windows 
+            2000 SP4 with Screenreader Y 5.0, IE 6.0 on Windows 2000 SP4 with Screenreader Z 2.0, and Firefox 1.5 on 
+            Windows XP SP2 with Screenreader X 4.0, Safari 2.0 with OS X 10.4.</li>
+    </ul>
+    <p>This page includes both <span property="schema:accessMode">visual</span> and <span 
+         property="schema:accessMode">textual</span> content. As both <span property="schema:accessibilityFeature" 
+         content="alternativeText">alternative text</span> and <span property="accessibilityFeature" 
+         content="longDescription">extended descriptions</span> are included for all image content, the page is 
+       sufficient for reading in purely textual form.</p>
+</div>
+```
 
 ## 3. Explain discovery metadata in the metadata appendix
 
