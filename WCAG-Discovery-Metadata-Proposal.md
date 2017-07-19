@@ -19,7 +19,7 @@ Schema.org provides one such option for including discovery metadata within a We
 Add the following example of a claim enhanced with schema.org metadata:
 
 ```
-<div typeof="WebPage" vocab="http://schema.org">
+<div typeof="WebPage" vocab="http://schema.org/">
     <p property="accessibilitySummary">On 23 March 2009, all content available on
        the server at <a 
          href="http://www.wondercall.example.com">http://www.wondercall.example.com</a>
