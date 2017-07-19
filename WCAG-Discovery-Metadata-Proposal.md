@@ -39,8 +39,8 @@ Add the following example of a claim enhanced with schema.org metadata:
             Screenreader Z 2.0, and Firefox 1.5 on Windows XP SP2 with Screenreader
             X 4.0, Safari 2.0 with OS X 10.4.</li>
     </ul>
-    <p>This page includes both <span property="accessMode">visual</span> 
-       and <span property="accessMode">textual</span> content.
+    <p>This page includes both <span property="accessMode" content="textual">text</span>
+       and <span property="accessMode" content="visual">images</span>.
        <span property="accessibilityFeature" content="alternativeText">Alternative 
        text</span> is included for all image content and <span 
          property="accessibilityFeature" content="longDescription">long 
