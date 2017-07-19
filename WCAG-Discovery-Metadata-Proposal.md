@@ -49,7 +49,7 @@ Add the following example of a claim enhanced with schema.org metadata:
 </div>
 ```
 
-## 3. Explain discovery metadata in the metadata appendix
+## 3. Add schema.org to vocabulary list
 
 Add schema.org to the list of metadata vocabularies in [Appendix c](https://www.w3.org/TR/UNDERSTANDING-WCAG20/conformance.html#uc-conformance-requirements-head).
 
