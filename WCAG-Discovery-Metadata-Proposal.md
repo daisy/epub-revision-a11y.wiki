@@ -19,8 +19,8 @@ Schema.org provides one such option for including discovery metadata within a We
 Add the following example of a claim enhanced with schema.org metadata:
 
 ```
-<div typeof="schema:WebPage" about="#" prefix="schema: https://schema.org">
-    <p property="schema:accessibilitySummary">On 23 March 2009, all content available on
+<div typeof="WebPage" vocab="http://schema.org">
+    <p property="accessibilitySummary">On 23 March 2009, all content available on
        the server at <a 
          href="http://www.wondercall.example.com">http://www.wondercall.example.com</a>
        conforms to Web Content Accessibility Guidelines 2.0 at <a 
@@ -39,9 +39,9 @@ Add the following example of a claim enhanced with schema.org metadata:
             Screenreader Z 2.0, and Firefox 1.5 on Windows XP SP2 with Screenreader
             X 4.0, Safari 2.0 with OS X 10.4.</li>
     </ul>
-    <p>This page includes both <span property="schema:accessMode">visual</span> 
-       and <span property="schema:accessMode">textual</span> content. As both
-       <span property="schema:accessibilityFeature"
+    <p>This page includes both <span property="accessMode">visual</span> 
+       and <span property="accessMode">textual</span> content. As both
+       <span property="accessibilityFeature"
          content="alternativeText">alternative text</span> and <span 
          property="accessibilityFeature" content="longDescription">extended 
          descriptions</span> are included for all image content, the page is 
