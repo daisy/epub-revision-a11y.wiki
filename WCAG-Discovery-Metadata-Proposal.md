@@ -46,7 +46,7 @@ Add the following example of a claim enhanced with schema.org metadata:
 </div>
 ```
 
-## 3. Add schema.org to vocabulary list
+## 3. Update appendix
 
 Change the second list item in [Appendix C](https://www.w3.org/TR/UNDERSTANDING-WCAG20/conformance.html#uc-conformance-requirements-head) to the following:
 
