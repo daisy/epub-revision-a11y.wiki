@@ -4,17 +4,13 @@ The proposal to add discovery metadata to WCAG breaks down along the following t
 
 The following new bullet will be added to the list of optional reporting requirements in the [Conformance Claims section](https://www.w3.org/TR/WCAG20/#conformance-claims):
 
-<blockquote>
-"Machine-readable metadata that allows users to discover specific accessible characteristics of the content that might meet their needs."
-</blockquote>
+> A list of specific accessibility characteristics of the content, provided in machine-readable metadata.
 
 ## 2. Explain discovery metadata in understanding document
 
 Add the following new second paragraph to [Use of metadata to report conformance claims](https://www.w3.org/TR/UNDERSTANDING-WCAG20/conformance.html#uc-meta-claims-head):
 
-<blockquote>
-Schema.org provides one such option for including discovery metadata within a Web page. A set of descriptive accessibility properties is available under the CreativeWork type which, among other uses, provides the ability to include a summary of the overall accessibility of the page (e.g., the WCAG conformance claim), describe the accessible features of the content (e.g., availability of alternative text, extended descriptions and captions), and alert users to potential hazards (e.g., flashing). This information can be embedded in the page using any of RDFa, JSON and microdata. More information about these properties and their expected values is also available on the Web Schemas wiki.
-</blockquote>
+> Schema.org provides one such option for including discovery metadata within a Web page. A set of descriptive accessibility properties is available under the CreativeWork type which, among other uses, provides the ability to include a summary of the overall accessibility of the page (e.g., the WCAG conformance claim), describe the accessible features of the content (e.g., availability of alternative text, extended descriptions and captions), and alert users to potential hazards (e.g., flashing). This information can be embedded in the page using any of RDFa, JSON and microdata. More information about these properties and their expected values is also available on the Web Schemas wiki.
 
 Add the following example of a claim enhanced with schema.org metadata:
 
@@ -52,6 +48,8 @@ Add the following example of a claim enhanced with schema.org metadata:
 
 ## 3. Add schema.org to vocabulary list
 
-Add schema.org to the list of metadata vocabularies in [Appendix c](https://www.w3.org/TR/UNDERSTANDING-WCAG20/conformance.html#uc-conformance-requirements-head).
+Change the second list item in [Appendix C](https://www.w3.org/TR/UNDERSTANDING-WCAG20/conformance.html#uc-conformance-requirements-head) to the following:
 
-Schema.org is arguably the primary vocabulary for expressing metadata on the web now, at least that search will recognize.
+> Metadata can be used to locate and also to describe pages. When there are multiple versions of a page, metadata can help describe how pages are optimized for individuals with different disabilities. The user can use the metadata to locate accessible content and identify specific characteristics about the content that best meets their needs.
+
+Also, add schema.org to the list of metadata vocabularies in the resources section.
