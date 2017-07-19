@@ -40,12 +40,13 @@ Add the following example of a claim enhanced with schema.org metadata:
             X 4.0, Safari 2.0 with OS X 10.4.</li>
     </ul>
     <p>This page includes both <span property="accessMode">visual</span> 
-       and <span property="accessMode">textual</span> content. As both
-       <span property="accessibilityFeature"
-         content="alternativeText">alternative text</span> and <span 
-         property="accessibilityFeature" content="longDescription">extended 
-         descriptions</span> are included for all image content, the page is 
-       sufficient for reading in purely textual form.</p>
+       and <span property="accessMode">textual</span> content.
+       <span property="accessibilityFeature" content="alternativeText">Alternative 
+       text</span> is included for all image content and <span 
+         property="accessibilityFeature" content="longDescription">long 
+         descriptions</span> are also provided for images that require more 
+       than simple alternate text. All content is available in text, which 
+       can be accessed by assistive technology.</p>
 </div>
 ```
 
