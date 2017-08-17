@@ -48,7 +48,7 @@ Add the following example of a claim enhanced with schema.org metadata:
 
 ## 3. Update appendix
 
-Change the second list item in [Appendix C](https://www.w3.org/TR/UNDERSTANDING-WCAG20/conformance.html#uc-conformance-requirements-head) to the following:
+Change the second list item in [Appendix C](http://www.w3.org/TR/UNDERSTANDING-WCAG20/appendixC.html) to the following:
 
 > Metadata can be used to locate and also to describe pages. When there are multiple versions of a page, metadata can help describe how pages are optimized for individuals with different disabilities. The user can use the metadata to locate accessible content and identify specific characteristics about the content that best meets their needs.
 
